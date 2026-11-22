@@ -35,6 +35,9 @@
                 "event": "user.update"
             },
             {
+                "event": "user.prop.update"
+            },
+            {
                 "event": "device.update.blocked"
             },
             {

@@ -812,14 +812,27 @@ SWIFT_PROTOCOL("_TtP11DataroidSDK22GeofenceClientProtocol_")
 @end
 
 @class DataroidUser;
+@class DTRUserAttributes;
 SWIFT_PROTOCOL("_TtP11DataroidSDK18UserClientProtocol_")
 @protocol UserClientProtocol
-- (void)setUser:(DataroidUser * _Nonnull)user;
+- (void)setUser:(DataroidUser * _Nonnull)user SWIFT_DEPRECATED_MSG("Use setUser(_:attributes:) instead. Custom properties now belong to the attributes parameter.");
+/// Sets the active user and/or writes custom properties onto their profile.
+/// The two parameters map onto two events: <code>user</code> carries the customer id and the first-citizen
+/// fields to <code>user.update</code>, <code>attributes</code> carries custom properties to <code>user.prop.update</code>.
+/// Either may be <code>nil</code>.
+/// Passing <code>nil</code> for <code>user</code> is <em>not</em> a logout — the stored customer id is left untouched and
+/// the properties attach to whatever profile is current. Use <code>clearUser()</code> to log out.
+/// \param user Customer id and first-citizen fields, or <code>nil</code> while the user is still anonymous.
+///
+/// \param attributes Custom properties, or <code>nil</code> when there are none to write.
+///
+- (void)setUser:(DataroidUser * _Nullable)user attributes:(DTRUserAttributes * _Nullable)attributes;
 - (void)clearUser;
 @end
 
 @interface Dataroid (SWIFT_EXTENSION(DataroidSDK)) <UserClientProtocol>
-- (void)setUser:(DataroidUser * _Nonnull)user;
+- (void)setUser:(DataroidUser * _Nonnull)user SWIFT_DEPRECATED_MSG("Use setUser(_:attributes:) instead. Custom properties now belong to the attributes parameter.");
+- (void)setUser:(DataroidUser * _Nullable)user attributes:(DTRUserAttributes * _Nullable)attributes;
 - (void)clearUser;
 @end
 
@@ -940,6 +953,9 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _No
 /// Event name for user information update event, shouldn’t be used manually
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _Nonnull userUpdate;)
 + (NSString * _Nonnull)userUpdate SWIFT_WARN_UNUSED_RESULT;
+/// Event name for custom user property update event, shouldn’t be used manually
+SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _Nonnull userPropertyUpdate;)
++ (NSString * _Nonnull)userPropertyUpdate SWIFT_WARN_UNUSED_RESULT;
 /// Event name for session start event, shouldn’t be used manually
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _Nonnull sessionStart;)
 + (NSString * _Nonnull)sessionStart SWIFT_WARN_UNUSED_RESULT;
@@ -1102,7 +1118,6 @@ SWIFT_CLASS_NAMED("DataroidTrustPolicy")
 @end
 
 enum DTRGender : NSInteger;
-@class DTRUserAttributes;
 SWIFT_CLASS("_TtC11DataroidSDK12DataroidUser")
 @interface DataroidUser : NSObject
 @property (nonatomic, readonly, copy) NSString * _Nonnull userId;
@@ -1113,7 +1128,7 @@ SWIFT_CLASS("_TtC11DataroidSDK12DataroidUser")
 @property (nonatomic, copy) NSString * _Nullable lastName;
 @property (nonatomic) enum DTRGender gender;
 @property (nonatomic, copy) NSDate * _Nullable dateOfBirth;
-@property (nonatomic, strong) DTRUserAttributes * _Nullable attributes;
+@property (nonatomic, strong) DTRUserAttributes * _Nullable attributes SWIFT_DEPRECATED_MSG("Pass custom properties to setUser(_:attributes:) instead. Custom properties are no longer part of the user identity model.");
 - (nonnull instancetype)initWithUserId:(NSString * _Nonnull)userId OBJC_DESIGNATED_INITIALIZER;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
@@ -2179,6 +2194,9 @@ SWIFT_CLASS_NAMED("UserAttributes")
 - (nonnull instancetype)addFloat:(float)value forKey:(NSString * _Nonnull)name;
 - (nonnull instancetype)addBool:(BOOL)value forKey:(NSString * _Nonnull)name;
 - (nonnull instancetype)addString:(NSString * _Nonnull)value forKey:(NSString * _Nonnull)name;
+/// Stores the date at minute precision. Seconds and milliseconds are zeroed before the value
+/// is formatted, so two dates within the same minute are the same property value — they
+/// produce the same payload and the same dedup hash.
 - (nonnull instancetype)addDate:(NSDate * _Nonnull)value forKey:(NSString * _Nonnull)name;
 - (nonnull instancetype)addDecimal:(NSDecimal)value forKey:(NSString * _Nonnull)name;
 @end
@@ -3072,14 +3090,27 @@ SWIFT_PROTOCOL("_TtP11DataroidSDK22GeofenceClientProtocol_")
 @end
 
 @class DataroidUser;
+@class DTRUserAttributes;
 SWIFT_PROTOCOL("_TtP11DataroidSDK18UserClientProtocol_")
 @protocol UserClientProtocol
-- (void)setUser:(DataroidUser * _Nonnull)user;
+- (void)setUser:(DataroidUser * _Nonnull)user SWIFT_DEPRECATED_MSG("Use setUser(_:attributes:) instead. Custom properties now belong to the attributes parameter.");
+/// Sets the active user and/or writes custom properties onto their profile.
+/// The two parameters map onto two events: <code>user</code> carries the customer id and the first-citizen
+/// fields to <code>user.update</code>, <code>attributes</code> carries custom properties to <code>user.prop.update</code>.
+/// Either may be <code>nil</code>.
+/// Passing <code>nil</code> for <code>user</code> is <em>not</em> a logout — the stored customer id is left untouched and
+/// the properties attach to whatever profile is current. Use <code>clearUser()</code> to log out.
+/// \param user Customer id and first-citizen fields, or <code>nil</code> while the user is still anonymous.
+///
+/// \param attributes Custom properties, or <code>nil</code> when there are none to write.
+///
+- (void)setUser:(DataroidUser * _Nullable)user attributes:(DTRUserAttributes * _Nullable)attributes;
 - (void)clearUser;
 @end
 
 @interface Dataroid (SWIFT_EXTENSION(DataroidSDK)) <UserClientProtocol>
-- (void)setUser:(DataroidUser * _Nonnull)user;
+- (void)setUser:(DataroidUser * _Nonnull)user SWIFT_DEPRECATED_MSG("Use setUser(_:attributes:) instead. Custom properties now belong to the attributes parameter.");
+- (void)setUser:(DataroidUser * _Nullable)user attributes:(DTRUserAttributes * _Nullable)attributes;
 - (void)clearUser;
 @end
 
@@ -3200,6 +3231,9 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _No
 /// Event name for user information update event, shouldn’t be used manually
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _Nonnull userUpdate;)
 + (NSString * _Nonnull)userUpdate SWIFT_WARN_UNUSED_RESULT;
+/// Event name for custom user property update event, shouldn’t be used manually
+SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _Nonnull userPropertyUpdate;)
++ (NSString * _Nonnull)userPropertyUpdate SWIFT_WARN_UNUSED_RESULT;
 /// Event name for session start event, shouldn’t be used manually
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _Nonnull sessionStart;)
 + (NSString * _Nonnull)sessionStart SWIFT_WARN_UNUSED_RESULT;
@@ -3362,7 +3396,6 @@ SWIFT_CLASS_NAMED("DataroidTrustPolicy")
 @end
 
 enum DTRGender : NSInteger;
-@class DTRUserAttributes;
 SWIFT_CLASS("_TtC11DataroidSDK12DataroidUser")
 @interface DataroidUser : NSObject
 @property (nonatomic, readonly, copy) NSString * _Nonnull userId;
@@ -3373,7 +3406,7 @@ SWIFT_CLASS("_TtC11DataroidSDK12DataroidUser")
 @property (nonatomic, copy) NSString * _Nullable lastName;
 @property (nonatomic) enum DTRGender gender;
 @property (nonatomic, copy) NSDate * _Nullable dateOfBirth;
-@property (nonatomic, strong) DTRUserAttributes * _Nullable attributes;
+@property (nonatomic, strong) DTRUserAttributes * _Nullable attributes SWIFT_DEPRECATED_MSG("Pass custom properties to setUser(_:attributes:) instead. Custom properties are no longer part of the user identity model.");
 - (nonnull instancetype)initWithUserId:(NSString * _Nonnull)userId OBJC_DESIGNATED_INITIALIZER;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
@@ -4439,6 +4472,9 @@ SWIFT_CLASS_NAMED("UserAttributes")
 - (nonnull instancetype)addFloat:(float)value forKey:(NSString * _Nonnull)name;
 - (nonnull instancetype)addBool:(BOOL)value forKey:(NSString * _Nonnull)name;
 - (nonnull instancetype)addString:(NSString * _Nonnull)value forKey:(NSString * _Nonnull)name;
+/// Stores the date at minute precision. Seconds and milliseconds are zeroed before the value
+/// is formatted, so two dates within the same minute are the same property value — they
+/// produce the same payload and the same dedup hash.
 - (nonnull instancetype)addDate:(NSDate * _Nonnull)value forKey:(NSString * _Nonnull)name;
 - (nonnull instancetype)addDecimal:(NSDecimal)value forKey:(NSString * _Nonnull)name;
 @end

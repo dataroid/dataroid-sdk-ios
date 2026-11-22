@@ -4405,6 +4405,7 @@
               "Dynamic",
               "AccessControl",
               "DiscardableResult",
+              "RawDocComment",
               "ObjC"
             ],
             "isFromExtension": true,
@@ -7901,6 +7902,60 @@
                 "declKind": "Accessor",
                 "usr": "c:@M@DataroidSDK@objc(cs)DataroidPredefinedEvent(cm)userUpdate",
                 "mangledName": "$s11DataroidSDK0A15PredefinedEventC10userUpdateSSvgZ",
+                "moduleName": "DataroidSDK",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "userPropertyUpdate",
+            "printedName": "userPropertyUpdate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@DataroidSDK@objc(cs)DataroidPredefinedEvent(cpy)userPropertyUpdate",
+            "mangledName": "$s11DataroidSDK0A15PredefinedEventC18userPropertyUpdateSSvpZ",
+            "moduleName": "DataroidSDK",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DataroidSDK@objc(cs)DataroidPredefinedEvent(cm)userPropertyUpdate",
+                "mangledName": "$s11DataroidSDK0A15PredefinedEventC18userPropertyUpdateSSvgZ",
                 "moduleName": "DataroidSDK",
                 "static": true,
                 "implicit": true,
@@ -25617,14 +25672,13 @@
             "usr": "c:@M@DataroidSDK@objc(cs)DataroidUser(py)attributes",
             "mangledName": "$s11DataroidSDK0A4UserC10attributesAA0C10AttributesCSgvp",
             "moduleName": "DataroidSDK",
+            "deprecated": true,
             "declAttributes": [
-              "HasInitialValue",
               "Final",
-              "HasStorage",
               "AccessControl",
+              "Available",
               "ObjC"
             ],
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -25650,7 +25704,6 @@
                 "usr": "c:@M@DataroidSDK@objc(cs)DataroidUser(im)attributes",
                 "mangledName": "$s11DataroidSDK0A4UserC10attributesAA0C10AttributesCSgvg",
                 "moduleName": "DataroidSDK",
-                "implicit": true,
                 "declAttributes": [
                   "Final",
                   "ObjC"
@@ -25686,7 +25739,6 @@
                 "usr": "c:@M@DataroidSDK@objc(cs)DataroidUser(im)setAttributes:",
                 "mangledName": "$s11DataroidSDK0A4UserC10attributesAA0C10AttributesCSgvs",
                 "moduleName": "DataroidSDK",
-                "implicit": true,
                 "declAttributes": [
                   "Final",
                   "ObjC"
@@ -25708,9 +25760,11 @@
                 "usr": "s:11DataroidSDK0A4UserC10attributesAA0C10AttributesCSgvM",
                 "mangledName": "$s11DataroidSDK0A4UserC10attributesAA0C10AttributesCSgvM",
                 "moduleName": "DataroidSDK",
+                "deprecated": true,
                 "implicit": true,
                 "declAttributes": [
-                  "Final"
+                  "Final",
+                  "Available"
                 ],
                 "accessorKind": "_modify"
               }
@@ -56064,7 +56118,61 @@
             "usr": "c:@CM@DataroidSDK@objc(cs)Dataroid(im)setUser:",
             "mangledName": "$s11DataroidSDK0A0C7setUseryyAA0aD0CF",
             "moduleName": "DataroidSDK",
+            "deprecated": true,
             "objc_name": "setUser:",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "AccessControl",
+              "Available"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setUser",
+            "printedName": "setUser(_:attributes:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "DataroidSDK.DataroidUser?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DataroidUser",
+                    "printedName": "DataroidSDK.DataroidUser",
+                    "usr": "c:@M@DataroidSDK@objc(cs)DataroidUser"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "DataroidSDK.UserAttributes?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UserAttributes",
+                    "printedName": "DataroidSDK.UserAttributes",
+                    "usr": "c:@M@DataroidSDK@objc(cs)DTRUserAttributes"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@DataroidSDK@objc(cs)Dataroid(im)setUser:attributes:",
+            "mangledName": "$s11DataroidSDK0A0C7setUser_10attributesyAA0aD0CSg_AA0D10AttributesCSgtF",
+            "moduleName": "DataroidSDK",
+            "objc_name": "setUser:attributes:",
             "declAttributes": [
               "Final",
               "ObjC",
@@ -56988,8 +57096,63 @@
             "moduleName": "DataroidSDK",
             "genericSig": "<τ_0_0 where τ_0_0 : DataroidSDK.UserClientProtocol>",
             "sugared_genericSig": "<Self where Self : DataroidSDK.UserClientProtocol>",
+            "deprecated": true,
             "protocolReq": true,
             "declAttributes": [
+              "Available",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setUser",
+            "printedName": "setUser(_:attributes:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "DataroidSDK.DataroidUser?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DataroidUser",
+                    "printedName": "DataroidSDK.DataroidUser",
+                    "usr": "c:@M@DataroidSDK@objc(cs)DataroidUser"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "DataroidSDK.UserAttributes?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UserAttributes",
+                    "printedName": "DataroidSDK.UserAttributes",
+                    "usr": "c:@M@DataroidSDK@objc(cs)DTRUserAttributes"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@DataroidSDK@objc(pl)UserClientProtocol(im)setUser:attributes:",
+            "mangledName": "$s11DataroidSDK18UserClientProtocolP03setC0_10attributesyAA0aC0CSg_AA0C10AttributesCSgtF",
+            "moduleName": "DataroidSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : DataroidSDK.UserClientProtocol>",
+            "sugared_genericSig": "<Self where Self : DataroidSDK.UserClientProtocol>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
               "ObjC"
             ],
             "reqNewWitnessTableEntry": true,
@@ -72011,7 +72174,7 @@
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/WebBridge\/WebBridgeActionProcessor.swift",
       "kind": "Array",
-      "offset": 24700,
+      "offset": 25870,
       "length": 2,
       "value": "[]"
     },
@@ -72056,6 +72219,13 @@
       "offset": 656,
       "length": 3,
       "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/Attributes\/UserAttributes.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4382,
+      "length": 2,
+      "value": "60"
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Extensions\/Bundle+Helpers.swift",
@@ -72263,287 +72433,294 @@
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1585,
+      "offset": 1605,
+      "length": 18,
+      "value": "\"user.prop.update\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
+      "kind": "StringLiteral",
+      "offset": 1733,
       "length": 20,
       "value": "\"clientSessionStart\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1713,
+      "offset": 1861,
       "length": 19,
       "value": "\"clientSessionStop\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1850,
+      "offset": 1998,
       "length": 18,
       "value": "\"notificationOpen\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 1994,
+      "offset": 2142,
       "length": 22,
       "value": "\"notificationReceived\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2098,
+      "offset": 2246,
       "length": 14,
       "value": "\"goalAchieved\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2247,
+      "offset": 2395,
       "length": 25,
       "value": "\"inappMessageButtonClick\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2386,
+      "offset": 2534,
       "length": 18,
       "value": "\"inappMessageRead\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2520,
+      "offset": 2668,
       "length": 19,
       "value": "\"inappMessageClose\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2631,
+      "offset": 2779,
       "length": 22,
       "value": "\"inappMessagesFetched\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2775,
+      "offset": 2923,
       "length": 22,
       "value": "\"inappExposureHoldout\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 2916,
+      "offset": 3064,
       "length": 21,
       "value": "\"goalAchievedHoldout\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 3047,
+      "offset": 3195,
       "length": 11,
       "value": "\"firstOpen\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 3192,
+      "offset": 3340,
       "length": 24,
       "value": "\"device.update.settings\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 3328,
+      "offset": 3476,
       "length": 14,
       "value": "\"networkError\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 3447,
+      "offset": 3595,
       "length": 10,
       "value": "\"httpCall\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 3577,
+      "offset": 3725,
       "length": 11,
       "value": "\"addToCart\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 3734,
+      "offset": 3882,
       "length": 10,
       "value": "\"purchase\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 3931,
+      "offset": 4079,
       "length": 8,
       "value": "\"search\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 4114,
+      "offset": 4262,
       "length": 13,
       "value": "\"viewProduct\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 4296,
+      "offset": 4444,
       "length": 14,
       "value": "\"viewCategory\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 4464,
+      "offset": 4612,
       "length": 16,
       "value": "\"removeFromCart\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 4635,
+      "offset": 4783,
       "length": 11,
       "value": "\"clearCart\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 4809,
+      "offset": 4957,
       "length": 15,
       "value": "\"startCheckout\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 5019,
+      "offset": 5167,
       "length": 15,
       "value": "\"errorCheckout\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 5196,
+      "offset": 5344,
       "length": 15,
       "value": "\"addToWishList\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 5372,
+      "offset": 5520,
       "length": 20,
       "value": "\"removeFromWishList\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 5575,
+      "offset": 5723,
       "length": 18,
       "value": "\"deeplinkLaunched\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 5670,
+      "offset": 5818,
       "length": 13,
       "value": "\"buttonClick\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 5839,
+      "offset": 5987,
       "length": 19,
       "value": "\"radioButtonSelect\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 5935,
+      "offset": 6083,
       "length": 14,
       "value": "\"toggleChange\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 6047,
+      "offset": 6195,
       "length": 12,
       "value": "\"textChange\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 6120,
+      "offset": 6268,
       "length": 7,
       "value": "\"touch\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 6190,
+      "offset": 6338,
       "length": 7,
       "value": "\"swipe\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 6269,
+      "offset": 6417,
       "length": 11,
       "value": "\"longPress\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 6352,
+      "offset": 6500,
       "length": 11,
       "value": "\"doubleTap\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 6430,
+      "offset": 6578,
       "length": 7,
       "value": "\"crash\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 6501,
+      "offset": 6649,
       "length": 8,
       "value": "\"capped\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 6593,
+      "offset": 6741,
       "length": 18,
       "value": "\"contextTriggered\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 6723,
+      "offset": 6871,
       "length": 16,
       "value": "\"surveysFetched\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 6857,
+      "offset": 7005,
       "length": 17,
       "value": "\"surveyDisplayed\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
       "kind": "StringLiteral",
-      "offset": 7018,
+      "offset": 7166,
       "length": 13,
       "value": "\"surveyEnded\""
     },
@@ -73362,182 +73539,196 @@
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 6068,
+      "offset": 6987,
       "length": 8,
       "value": "\"_super\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 6105,
+      "offset": 7024,
       "length": 8,
       "value": "\"extras\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 6153,
+      "offset": 7072,
       "length": 16,
       "value": "\"inappMessageId\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 6208,
+      "offset": 7127,
       "length": 10,
       "value": "\"buttonId\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 6253,
+      "offset": 7172,
       "length": 14,
       "value": "\"triggerEvent\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 6313,
+      "offset": 7232,
       "length": 25,
       "value": "\"inappMessageCloseOption\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 6382,
+      "offset": 7301,
       "length": 6,
       "value": "\"APNS\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 6417,
+      "offset": 7336,
       "length": 8,
       "value": "\"viewId\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 6464,
+      "offset": 7383,
       "length": 4,
       "value": "\"id\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 6498,
+      "offset": 7417,
       "length": 9,
       "value": "\"version\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 6539,
+      "offset": 7458,
       "length": 10,
       "value": "\"surveyId\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 6581,
+      "offset": 7500,
       "length": 11,
       "value": "\"surveyIds\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 6623,
+      "offset": 7542,
       "length": 10,
       "value": "\"inappIds\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 6665,
+      "offset": 7584,
       "length": 11,
       "value": "\"viewLabel\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 6719,
+      "offset": 7638,
       "length": 6,
       "value": "\"snId\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 6757,
+      "offset": 7676,
       "length": 11,
       "value": "\"firstOpen\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 6846,
+      "offset": 7765,
       "length": 7,
       "value": "\"INAPP\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 6902,
+      "offset": 7821,
       "length": 19,
       "value": "\"ACTION_BASED_PUSH\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 6965,
+      "offset": 7884,
       "length": 8,
       "value": "\"SURVEY\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 7043,
+      "offset": 7962,
       "length": 3,
       "value": "\"t\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 7085,
+      "offset": 8004,
       "length": 4,
       "value": "\"mc\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 7130,
+      "offset": 8049,
       "length": 4,
       "value": "\"pt\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 7175,
+      "offset": 8094,
       "length": 4,
       "value": "\"pu\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 7224,
+      "offset": 8143,
       "length": 4,
       "value": "\"dc\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "StringLiteral",
-      "offset": 7271,
+      "offset": 8190,
       "length": 5,
       "value": "\"eid\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
       "kind": "BooleanLiteral",
-      "offset": 11583,
+      "offset": 12502,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
+      "kind": "BooleanLiteral",
+      "offset": 12561,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Makers\/EventMaker.swift",
+      "kind": "BooleanLiteral",
+      "offset": 12616,
       "length": 4,
       "value": "true"
     },
@@ -75080,6 +75271,55 @@
       "offset": 17390,
       "length": 1,
       "value": "1"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/Model\/User\/DataroidUser.swift",
+      "kind": "StringLiteral",
+      "offset": 1723,
+      "length": 7,
+      "value": "\"email\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/Model\/User\/DataroidUser.swift",
+      "kind": "StringLiteral",
+      "offset": 1758,
+      "length": 7,
+      "value": "\"phone\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/Model\/User\/DataroidUser.swift",
+      "kind": "StringLiteral",
+      "offset": 1798,
+      "length": 5,
+      "value": "\"nid\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/Model\/User\/DataroidUser.swift",
+      "kind": "StringLiteral",
+      "offset": 1835,
+      "length": 4,
+      "value": "\"fn\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/Model\/User\/DataroidUser.swift",
+      "kind": "StringLiteral",
+      "offset": 1870,
+      "length": 4,
+      "value": "\"ln\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/Model\/User\/DataroidUser.swift",
+      "kind": "StringLiteral",
+      "offset": 1903,
+      "length": 4,
+      "value": "\"gn\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/Model\/User\/DataroidUser.swift",
+      "kind": "StringLiteral",
+      "offset": 1941,
+      "length": 5,
+      "value": "\"dob\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Operations\/ContextTriggerFetchOperation.swift",
@@ -80305,29 +80545,43 @@
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/User Dedup\/UserUpdateDedupService.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1444,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/User Dedup\/UserUpdateDedupService.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1490,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/User Dedup\/UserUpdateDedupService.swift",
       "kind": "StringLiteral",
-      "offset": 785,
+      "offset": 2285,
       "length": 9,
       "value": "\"_super.\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/User Dedup\/UserUpdateDedupService.swift",
       "kind": "StringLiteral",
-      "offset": 826,
+      "offset": 2326,
       "length": 6,
       "value": "\"_uid\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/User Dedup\/UserUpdateDedupService.swift",
       "kind": "IntegerLiteral",
-      "offset": 955,
+      "offset": 3281,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/User Dedup\/UserUpdateDedupService.swift",
       "kind": "StringLiteral",
-      "offset": 1024,
+      "offset": 3350,
       "length": 30,
       "value": "\"com.dataroid.userUpdateDedup\""
     },

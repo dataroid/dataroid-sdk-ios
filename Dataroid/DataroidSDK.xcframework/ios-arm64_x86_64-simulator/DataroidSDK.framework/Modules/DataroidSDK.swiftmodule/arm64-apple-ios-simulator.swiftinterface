@@ -291,6 +291,7 @@ extension DataroidSDK.InAppMessageDeliveryType : Swift.CustomStringConvertible {
   @objc public static let pushTokenUpdate: Swift.String
   @objc public static let languageUpdate: Swift.String
   @objc public static let userUpdate: Swift.String
+  @objc public static let userPropertyUpdate: Swift.String
   @objc public static let sessionStart: Swift.String
   @objc public static let sessionStop: Swift.String
   @objc public static let notificationOpen: Swift.String
@@ -841,7 +842,13 @@ extension DataroidSDK.Dataroid : DataroidSDK.DeeplinkClientProtocol {
   @objc final public var lastName: Swift.String?
   @objc final public var gender: DataroidSDK.Gender
   @objc final public var dateOfBirth: Foundation.Date?
-  @objc final public var attributes: DataroidSDK.UserAttributes?
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc @available(*, deprecated, message: "Pass custom properties to setUser(_:attributes:) instead. Custom properties are no longer part of the user identity model.")
+  final public var attributes: DataroidSDK.UserAttributes? {
+    @objc get
+    @objc set
+  }
+  #endif
   @objc public init(userId: Swift.String)
   @objc deinit
 }
@@ -1884,11 +1891,19 @@ extension DataroidSDK.Dataroid : DataroidSDK.SuperAttributeClientProtocol {
   @objc deinit
 }
 @objc public protocol UserClientProtocol {
-  @objc func setUser(_ user: DataroidSDK.DataroidUser)
+  @objc @available(*, deprecated, message: "Use setUser(_:attributes:) instead. Custom properties now belong to the attributes parameter.")
+  func setUser(_ user: DataroidSDK.DataroidUser)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc func setUser(_ user: DataroidSDK.DataroidUser?, attributes: DataroidSDK.UserAttributes?)
+  #endif
   @objc func clearUser()
 }
 extension DataroidSDK.Dataroid : DataroidSDK.UserClientProtocol {
+  @available(*, deprecated, message: "Use setUser(_:attributes:) instead. Custom properties now belong to the attributes parameter.")
   @objc final public func setUser(_ user: DataroidSDK.DataroidUser)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func setUser(_ user: DataroidSDK.DataroidUser?, attributes: DataroidSDK.UserAttributes?)
+  #endif
   @objc final public func clearUser()
 }
 @objc(DTRViewCategoryEventAttributes) @objcMembers final public class ViewCategoryEventAttributes : DataroidSDK.Attributes {
