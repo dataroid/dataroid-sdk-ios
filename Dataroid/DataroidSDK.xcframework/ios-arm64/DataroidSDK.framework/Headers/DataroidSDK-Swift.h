@@ -376,12 +376,18 @@ SWIFT_CLASS_NAMED("AppInbox")
 @interface DTRAppInbox : NSObject
 /// App Inbox delegate
 @property (nonatomic, weak) id <DTRAppInboxDelegate> _Nullable delegate;
-/// Fetchs stored inbox messages from database
-- (NSArray<DTRInboxMessage *> * _Nullable)fetchMessages SWIFT_WARN_UNUSED_RESULT;
-/// Fetchs stored inbox messages from database with query
+/// Fetches the stored messages of the given customer and the messages without a customer ID
+/// \param customerId Customer ID of the user signed in to your app, or nil when no user is signed in
+///
+- (NSArray<DTRInboxMessage *> * _Nullable)fetchMessagesWithCustomerId:(NSString * _Nullable)customerId SWIFT_WARN_UNUSED_RESULT;
+/// Fetches the stored messages of the given customer and the messages without a customer ID that match the query
+/// \param customerId Customer ID of the user signed in to your app, or nil when no user is signed in
+///
 /// \param query Query for messages
 ///
-- (NSArray<DTRInboxMessage *> * _Nullable)fetchMessagesWithQuery:(DTRAppInboxQuery * _Nullable)query SWIFT_WARN_UNUSED_RESULT;
+- (NSArray<DTRInboxMessage *> * _Nullable)fetchMessagesWithCustomerId:(NSString * _Nullable)customerId query:(DTRAppInboxQuery * _Nullable)query SWIFT_WARN_UNUSED_RESULT;
+- (NSArray<DTRInboxMessage *> * _Nullable)fetchMessages SWIFT_WARN_UNUSED_RESULT SWIFT_UNAVAILABLE_MSG("Use fetchMessages(customerId:) instead. Pass the customer ID of the user signed in to your app, or nil when no user is signed in.");
+- (NSArray<DTRInboxMessage *> * _Nullable)fetchMessagesWithQuery:(DTRAppInboxQuery * _Nullable)query SWIFT_WARN_UNUSED_RESULT SWIFT_UNAVAILABLE_MSG("Use fetchMessages(customerId:query:) instead. Pass the customer ID of the user signed in to your app, or nil when no user is signed in.");
 /// Deletes inbox messages from database
 /// \param ids Message identifiers
 ///
@@ -397,10 +403,20 @@ SWIFT_CLASS_NAMED("AppInbox")
 SWIFT_PROTOCOL("_TtP11DataroidSDK22AppInboxClientProtocol_")
 @protocol AppInboxClientProtocol
 @property (nonatomic, strong) id <DTRAppInboxDelegate> _Nullable delegate;
-- (NSArray<DTRInboxMessage *> * _Nullable)fetchMessages SWIFT_WARN_UNUSED_RESULT;
-- (NSArray<DTRInboxMessage *> * _Nullable)fetchMessagesWithQuery:(DTRAppInboxQuery * _Nullable)query SWIFT_WARN_UNUSED_RESULT;
+/// Fetches the stored messages of the given customer and the messages without a customer ID
+/// \param customerId Customer ID of the user signed in to your app, or nil when no user is signed in
+///
+- (NSArray<DTRInboxMessage *> * _Nullable)fetchMessagesWithCustomerId:(NSString * _Nullable)customerId SWIFT_WARN_UNUSED_RESULT;
+/// Fetches the stored messages of the given customer and the messages without a customer ID that match the query
+/// \param customerId Customer ID of the user signed in to your app, or nil when no user is signed in
+///
+/// \param query Query for messages
+///
+- (NSArray<DTRInboxMessage *> * _Nullable)fetchMessagesWithCustomerId:(NSString * _Nullable)customerId query:(DTRAppInboxQuery * _Nullable)query SWIFT_WARN_UNUSED_RESULT;
 - (BOOL)deleteMessagesWithIds:(NSArray<NSNumber *> * _Nonnull)ids SWIFT_WARN_UNUSED_RESULT;
 - (BOOL)readMessagesWithIds:(NSArray<NSNumber *> * _Nonnull)ids SWIFT_WARN_UNUSED_RESULT;
+- (NSArray<DTRInboxMessage *> * _Nullable)fetchMessages SWIFT_WARN_UNUSED_RESULT SWIFT_UNAVAILABLE_MSG("Use fetchMessages(customerId:) instead. Pass the customer ID of the user signed in to your app, or nil when no user is signed in.");
+- (NSArray<DTRInboxMessage *> * _Nullable)fetchMessagesWithQuery:(DTRAppInboxQuery * _Nullable)query SWIFT_WARN_UNUSED_RESULT SWIFT_UNAVAILABLE_MSG("Use fetchMessages(customerId:query:) instead. Pass the customer ID of the user signed in to your app, or nil when no user is signed in.");
 @end
 
 SWIFT_CLASS("_TtC11DataroidSDK14AppInboxConfig")
@@ -821,19 +837,21 @@ SWIFT_PROTOCOL("_TtP11DataroidSDK18UserClientProtocol_")
 /// fields to <code>user.update</code>, <code>attributes</code> carries custom properties to <code>user.prop.update</code>.
 /// Either may be <code>nil</code>.
 /// Passing <code>nil</code> for <code>user</code> is <em>not</em> a logout — the stored customer id is left untouched and
-/// the properties attach to whatever profile is current. Use <code>clearUser()</code> to log out.
+/// the properties attach to whatever profile is current.
 /// \param user Customer id and first-citizen fields, or <code>nil</code> while the user is still anonymous.
 ///
 /// \param attributes Custom properties, or <code>nil</code> when there are none to write.
 ///
 - (void)setUser:(DataroidUser * _Nullable)user attributes:(DTRUserAttributes * _Nullable)attributes;
-- (void)clearUser;
+/// Has no effect. The last user set with <code>setUser(_:attributes:)</code> stays as the current user.
+- (void)clearUser SWIFT_DEPRECATED_MSG("clearUser() has no effect. The last user set with setUser(_:attributes:) stays as the current user.");
 @end
 
 @interface Dataroid (SWIFT_EXTENSION(DataroidSDK)) <UserClientProtocol>
 - (void)setUser:(DataroidUser * _Nonnull)user SWIFT_DEPRECATED_MSG("Use setUser(_:attributes:) instead. Custom properties now belong to the attributes parameter.");
 - (void)setUser:(DataroidUser * _Nullable)user attributes:(DTRUserAttributes * _Nullable)attributes;
-- (void)clearUser;
+/// Has no effect. The last user set with <code>setUser(_:attributes:)</code> stays as the current user.
+- (void)clearUser SWIFT_DEPRECATED_MSG("clearUser() has no effect. The last user set with setUser(_:attributes:) stays as the current user.");
 @end
 
 @interface Dataroid (SWIFT_EXTENSION(DataroidSDK)) <CrashReportingClientProtocol>

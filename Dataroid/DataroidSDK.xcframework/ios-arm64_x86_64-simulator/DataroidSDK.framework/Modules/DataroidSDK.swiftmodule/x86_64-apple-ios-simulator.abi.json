@@ -24259,48 +24259,7 @@
           {
             "kind": "Function",
             "name": "fetchMessages",
-            "printedName": "fetchMessages()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "[DataroidSDK.InboxMessage]?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Array",
-                    "printedName": "[DataroidSDK.InboxMessage]",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "InboxMessage",
-                        "printedName": "DataroidSDK.InboxMessage",
-                        "usr": "c:@M@DataroidSDK@objc(cs)DTRInboxMessage"
-                      }
-                    ],
-                    "usr": "s:Sa"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "c:@M@DataroidSDK@objc(pl)AppInboxClientProtocol(im)fetchMessages",
-            "mangledName": "$s11DataroidSDK22AppInboxClientProtocolP13fetchMessagesSayAA0D7MessageCGSgyF",
-            "moduleName": "DataroidSDK",
-            "genericSig": "<τ_0_0 where τ_0_0 : DataroidSDK.AppInboxClientProtocol>",
-            "sugared_genericSig": "<Self where Self : DataroidSDK.AppInboxClientProtocol>",
-            "protocolReq": true,
-            "declAttributes": [
-              "ObjC"
-            ],
-            "reqNewWitnessTableEntry": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "fetchMessages",
-            "printedName": "fetchMessages(query:)",
+            "printedName": "fetchMessages(customerId:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -24327,6 +24286,76 @@
               {
                 "kind": "TypeNominal",
                 "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@DataroidSDK@objc(pl)AppInboxClientProtocol(im)fetchMessagesWithCustomerId:",
+            "mangledName": "$s11DataroidSDK22AppInboxClientProtocolP13fetchMessages10customerIdSayAA0D7MessageCGSgSSSg_tF",
+            "moduleName": "DataroidSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : DataroidSDK.AppInboxClientProtocol>",
+            "sugared_genericSig": "<Self where Self : DataroidSDK.AppInboxClientProtocol>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "fetchMessages",
+            "printedName": "fetchMessages(customerId:query:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[DataroidSDK.InboxMessage]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[DataroidSDK.InboxMessage]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "InboxMessage",
+                        "printedName": "DataroidSDK.InboxMessage",
+                        "usr": "c:@M@DataroidSDK@objc(cs)DTRInboxMessage"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
                 "printedName": "DataroidSDK.AppInboxQuery?",
                 "children": [
                   {
@@ -24340,13 +24369,14 @@
               }
             ],
             "declKind": "Func",
-            "usr": "c:@M@DataroidSDK@objc(pl)AppInboxClientProtocol(im)fetchMessagesWithQuery:",
-            "mangledName": "$s11DataroidSDK22AppInboxClientProtocolP13fetchMessages5querySayAA0D7MessageCGSgAA0cD5QueryCSg_tF",
+            "usr": "c:@M@DataroidSDK@objc(pl)AppInboxClientProtocol(im)fetchMessagesWithCustomerId:query:",
+            "mangledName": "$s11DataroidSDK22AppInboxClientProtocolP13fetchMessages10customerId5querySayAA0D7MessageCGSgSSSg_AA0cD5QueryCSgtF",
             "moduleName": "DataroidSDK",
             "genericSig": "<τ_0_0 where τ_0_0 : DataroidSDK.AppInboxClientProtocol>",
             "sugared_genericSig": "<Self where Self : DataroidSDK.AppInboxClientProtocol>",
             "protocolReq": true,
             "declAttributes": [
+              "RawDocComment",
               "ObjC"
             ],
             "reqNewWitnessTableEntry": true,
@@ -49255,47 +49285,7 @@
           {
             "kind": "Function",
             "name": "fetchMessages",
-            "printedName": "fetchMessages()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "[DataroidSDK.InboxMessage]?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Array",
-                    "printedName": "[DataroidSDK.InboxMessage]",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "InboxMessage",
-                        "printedName": "DataroidSDK.InboxMessage",
-                        "usr": "c:@M@DataroidSDK@objc(cs)DTRInboxMessage"
-                      }
-                    ],
-                    "usr": "s:Sa"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "c:@M@DataroidSDK@objc(cs)DTRAppInbox(im)fetchMessages",
-            "mangledName": "$s11DataroidSDK8AppInboxC13fetchMessagesSayAA0D7MessageCGSgyF",
-            "moduleName": "DataroidSDK",
-            "declAttributes": [
-              "Final",
-              "AccessControl",
-              "RawDocComment",
-              "ObjC"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "fetchMessages",
-            "printedName": "fetchMessages(query:)",
+            "printedName": "fetchMessages(customerId:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -49322,6 +49312,74 @@
               {
                 "kind": "TypeNominal",
                 "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@DataroidSDK@objc(cs)DTRAppInbox(im)fetchMessagesWithCustomerId:",
+            "mangledName": "$s11DataroidSDK8AppInboxC13fetchMessages10customerIdSayAA0D7MessageCGSgSSSg_tF",
+            "moduleName": "DataroidSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "fetchMessages",
+            "printedName": "fetchMessages(customerId:query:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[DataroidSDK.InboxMessage]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[DataroidSDK.InboxMessage]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "InboxMessage",
+                        "printedName": "DataroidSDK.InboxMessage",
+                        "usr": "c:@M@DataroidSDK@objc(cs)DTRInboxMessage"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
                 "printedName": "DataroidSDK.AppInboxQuery?",
                 "children": [
                   {
@@ -49335,8 +49393,8 @@
               }
             ],
             "declKind": "Func",
-            "usr": "c:@M@DataroidSDK@objc(cs)DTRAppInbox(im)fetchMessagesWithQuery:",
-            "mangledName": "$s11DataroidSDK8AppInboxC13fetchMessages5querySayAA0D7MessageCGSgAA0cD5QueryCSg_tF",
+            "usr": "c:@M@DataroidSDK@objc(cs)DTRAppInbox(im)fetchMessagesWithCustomerId:query:",
+            "mangledName": "$s11DataroidSDK8AppInboxC13fetchMessages10customerId5querySayAA0D7MessageCGSgSSSg_AA0cD5QueryCSgtF",
             "moduleName": "DataroidSDK",
             "declAttributes": [
               "Final",
@@ -56196,11 +56254,14 @@
             "usr": "c:@CM@DataroidSDK@objc(cs)Dataroid(im)clearUser",
             "mangledName": "$s11DataroidSDK0A0C9clearUseryyF",
             "moduleName": "DataroidSDK",
+            "deprecated": true,
             "objc_name": "clearUser",
             "declAttributes": [
               "Final",
               "ObjC",
-              "AccessControl"
+              "AccessControl",
+              "Available",
+              "RawDocComment"
             ],
             "isFromExtension": true,
             "funcSelfKind": "NonMutating"
@@ -57175,8 +57236,11 @@
             "moduleName": "DataroidSDK",
             "genericSig": "<τ_0_0 where τ_0_0 : DataroidSDK.UserClientProtocol>",
             "sugared_genericSig": "<Self where Self : DataroidSDK.UserClientProtocol>",
+            "deprecated": true,
             "protocolReq": true,
             "declAttributes": [
+              "Available",
+              "RawDocComment",
               "ObjC"
             ],
             "reqNewWitnessTableEntry": true,
@@ -72174,7 +72238,7 @@
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/WebBridge\/WebBridgeActionProcessor.swift",
       "kind": "Array",
-      "offset": 25870,
+      "offset": 25949,
       "length": 2,
       "value": "[]"
     },

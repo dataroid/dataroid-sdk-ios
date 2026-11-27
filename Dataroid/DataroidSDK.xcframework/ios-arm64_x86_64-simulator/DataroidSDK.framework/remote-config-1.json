@@ -480,7 +480,7 @@
                 "evt": [
                     {
                         "name": "^(buttonClick|toggleChange|radioButtonSelect)$",
-                        "conds": [
+                        "conditions": [
                             {
                                 "key": "ac",
                                 "operator": "BOOLEAN",
@@ -737,7 +737,7 @@
                 "evt": [
                     {
                         "name": "^textChange$",
-                        "conds": [
+                        "conditions": [
                             {
                                 "key": "ac",
                                 "operator": "BOOLEAN",

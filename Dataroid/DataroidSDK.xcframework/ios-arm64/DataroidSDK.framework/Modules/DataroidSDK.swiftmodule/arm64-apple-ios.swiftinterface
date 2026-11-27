@@ -820,13 +820,21 @@ extension DataroidSDK.Dataroid : DataroidSDK.DeeplinkClientProtocol {
   @objc var delegate: (any DataroidSDK.AppInboxDelegate)? { get set }
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
-  @objc func fetchMessages() -> [DataroidSDK.InboxMessage]?
+  @objc func fetchMessages(customerId: Swift.String?) -> [DataroidSDK.InboxMessage]?
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
-  @objc func fetchMessages(query: DataroidSDK.AppInboxQuery?) -> [DataroidSDK.InboxMessage]?
+  @objc func fetchMessages(customerId: Swift.String?, query: DataroidSDK.AppInboxQuery?) -> [DataroidSDK.InboxMessage]?
   #endif
   @objc func deleteMessages(ids: [Swift.Int64]) -> Swift.Bool
   @objc func readMessages(ids: [Swift.Int64]) -> Swift.Bool
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc @available(*, unavailable, message: "Use fetchMessages(customerId:) instead. Pass the customer ID of the user signed in to your app, or nil when no user is signed in.")
+  func fetchMessages() -> [DataroidSDK.InboxMessage]?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc @available(*, unavailable, message: "Use fetchMessages(customerId:query:) instead. Pass the customer ID of the user signed in to your app, or nil when no user is signed in.")
+  func fetchMessages(query: DataroidSDK.AppInboxQuery?) -> [DataroidSDK.InboxMessage]?
+  #endif
 }
 @objc @_inheritsConvenienceInitializers @objcMembers final public class InAppMessagingConfig : ObjectiveC.NSObject {
   @objc final public var enabled: Swift.Bool
@@ -1640,10 +1648,18 @@ extension UserNotifications.UNNotificationContent {
 @_hasMissingDesignatedInitializers @objcMembers @objc(DTRAppInbox) final public class AppInbox : ObjectiveC.NSObject {
   @objc weak final public var delegate: (any DataroidSDK.AppInboxDelegate)?
   #if compiler(>=5.3) && $NonescapableTypes
-  @objc final public func fetchMessages() -> [DataroidSDK.InboxMessage]?
+  @objc final public func fetchMessages(customerId: Swift.String?) -> [DataroidSDK.InboxMessage]?
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
-  @objc final public func fetchMessages(query: DataroidSDK.AppInboxQuery?) -> [DataroidSDK.InboxMessage]?
+  @objc final public func fetchMessages(customerId: Swift.String?, query: DataroidSDK.AppInboxQuery?) -> [DataroidSDK.InboxMessage]?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc @available(*, unavailable, message: "Use fetchMessages(customerId:) instead. Pass the customer ID of the user signed in to your app, or nil when no user is signed in.")
+  final public func fetchMessages() -> [DataroidSDK.InboxMessage]?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc @available(*, unavailable, message: "Use fetchMessages(customerId:query:) instead. Pass the customer ID of the user signed in to your app, or nil when no user is signed in.")
+  final public func fetchMessages(query: DataroidSDK.AppInboxQuery?) -> [DataroidSDK.InboxMessage]?
   #endif
   @objc final public func deleteMessages(ids: [Swift.Int64]) -> Swift.Bool
   @objc final public func readMessages(ids: [Swift.Int64]) -> Swift.Bool
@@ -1896,7 +1912,8 @@ extension DataroidSDK.Dataroid : DataroidSDK.SuperAttributeClientProtocol {
   #if compiler(>=5.3) && $NonescapableTypes
   @objc func setUser(_ user: DataroidSDK.DataroidUser?, attributes: DataroidSDK.UserAttributes?)
   #endif
-  @objc func clearUser()
+  @objc @available(*, deprecated, message: "clearUser() has no effect. The last user set with setUser(_:attributes:) stays as the current user.")
+  func clearUser()
 }
 extension DataroidSDK.Dataroid : DataroidSDK.UserClientProtocol {
   @available(*, deprecated, message: "Use setUser(_:attributes:) instead. Custom properties now belong to the attributes parameter.")
@@ -1904,6 +1921,7 @@ extension DataroidSDK.Dataroid : DataroidSDK.UserClientProtocol {
   #if compiler(>=5.3) && $NonescapableTypes
   @objc final public func setUser(_ user: DataroidSDK.DataroidUser?, attributes: DataroidSDK.UserAttributes?)
   #endif
+  @available(*, deprecated, message: "clearUser() has no effect. The last user set with setUser(_:attributes:) stays as the current user.")
   @objc final public func clearUser()
 }
 @objc(DTRViewCategoryEventAttributes) @objcMembers final public class ViewCategoryEventAttributes : DataroidSDK.Attributes {
