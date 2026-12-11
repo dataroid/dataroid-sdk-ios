@@ -952,6 +952,24 @@ SWIFT_CLASS("_TtC11DataroidSDK14DataroidConfig")
 - (nonnull instancetype)initWithSdkKey:(NSString * _Nonnull)sdkKey serverURL:(NSString * _Nonnull)serverURL appGroup:(NSString * _Nonnull)appGroup languageCode:(NSString * _Nonnull)languageCode;
 @end
 
+/// Values that personalize a custom in-app message, provided by the host application
+SWIFT_CLASS("_TtC11DataroidSDK33DataroidPersonalizationAttributes")
+@interface DataroidPersonalizationAttributes : NSObject
+/// Customer ID of the user that the values belong to
+@property (nonatomic, readonly, copy) NSString * _Nonnull userId;
+/// Values by key. Keys must be the same as the keys entered in the Dataroid Panel,
+/// values are displayed as plain text.
+@property (nonatomic, readonly, copy) NSDictionary<NSString *, NSString *> * _Nonnull attributes;
+/// Creates the personalization values of a user, keys and values that are not strings are ignored
+/// \param userId Customer ID passed to <code>getDataroidPersonalizationAttributes</code>
+///
+/// \param attributes Values by key
+///
+- (nonnull instancetype)initWithUserId:(NSString * _Nonnull)userId attributes:(NSDictionary * _Nonnull)objcAttributes;
+- (nonnull instancetype)init SWIFT_UNAVAILABLE;
++ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
+@end
+
 SWIFT_CLASS("_TtC11DataroidSDK23DataroidPredefinedEvent")
 @interface DataroidPredefinedEvent : NSObject
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
@@ -1004,6 +1022,9 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _No
 /// Event name for holdout in-app exposure, shouldn’t be used manually
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _Nonnull inAppExposureHoldout;)
 + (NSString * _Nonnull)inAppExposureHoldout SWIFT_WARN_UNUSED_RESULT;
+/// Event name for a triggered in-app message that is not shown, shouldn’t be used manually
+SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _Nonnull inAppMessageNotShown;)
++ (NSString * _Nonnull)inAppMessageNotShown SWIFT_WARN_UNUSED_RESULT;
 /// Event name for holdout goal achieved, shouldn’t be used manually
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _Nonnull goalAchievedHoldout;)
 + (NSString * _Nonnull)goalAchievedHoldout SWIFT_WARN_UNUSED_RESULT;
@@ -1470,6 +1491,19 @@ SWIFT_PROTOCOL_NAMED("InAppMessageListener")
 /// (type and the relevant native/custom fields) about to be shown.
 ///
 - (void)willShowInApp:(DTRInAppDisplayInfo * _Nonnull)inappDisplayInfo;
+/// Delegate method that will be invoked before a personalized custom in-app message is shown,
+/// to get the values that personalize the message.
+/// The SDK calls this method off the main thread and waits at most 3 seconds for the completion.
+/// Only the first call of the completion is used. When the values are not provided in time or
+/// a required value is missing, the message is shown with its default texts or not shown,
+/// depending on its configuration in the Dataroid Panel.
+/// \param userId Customer ID of the current user
+///
+/// \param language Language of the content that will be shown
+///
+/// \param completion Block to call with the values of the user
+///
+- (void)getDataroidPersonalizationAttributesWithUserId:(NSString * _Nonnull)userId language:(NSString * _Nonnull)language completion:(void (^ _Nonnull)(DataroidPersonalizationAttributes * _Nullable))completion;
 @end
 
 typedef SWIFT_ENUM_NAMED(NSInteger, DTRInAppMessageLocation, "InAppMessageLocation", open) {
@@ -3248,6 +3282,24 @@ SWIFT_CLASS("_TtC11DataroidSDK14DataroidConfig")
 - (nonnull instancetype)initWithSdkKey:(NSString * _Nonnull)sdkKey serverURL:(NSString * _Nonnull)serverURL appGroup:(NSString * _Nonnull)appGroup languageCode:(NSString * _Nonnull)languageCode;
 @end
 
+/// Values that personalize a custom in-app message, provided by the host application
+SWIFT_CLASS("_TtC11DataroidSDK33DataroidPersonalizationAttributes")
+@interface DataroidPersonalizationAttributes : NSObject
+/// Customer ID of the user that the values belong to
+@property (nonatomic, readonly, copy) NSString * _Nonnull userId;
+/// Values by key. Keys must be the same as the keys entered in the Dataroid Panel,
+/// values are displayed as plain text.
+@property (nonatomic, readonly, copy) NSDictionary<NSString *, NSString *> * _Nonnull attributes;
+/// Creates the personalization values of a user, keys and values that are not strings are ignored
+/// \param userId Customer ID passed to <code>getDataroidPersonalizationAttributes</code>
+///
+/// \param attributes Values by key
+///
+- (nonnull instancetype)initWithUserId:(NSString * _Nonnull)userId attributes:(NSDictionary * _Nonnull)objcAttributes;
+- (nonnull instancetype)init SWIFT_UNAVAILABLE;
++ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
+@end
+
 SWIFT_CLASS("_TtC11DataroidSDK23DataroidPredefinedEvent")
 @interface DataroidPredefinedEvent : NSObject
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
@@ -3300,6 +3352,9 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _No
 /// Event name for holdout in-app exposure, shouldn’t be used manually
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _Nonnull inAppExposureHoldout;)
 + (NSString * _Nonnull)inAppExposureHoldout SWIFT_WARN_UNUSED_RESULT;
+/// Event name for a triggered in-app message that is not shown, shouldn’t be used manually
+SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _Nonnull inAppMessageNotShown;)
++ (NSString * _Nonnull)inAppMessageNotShown SWIFT_WARN_UNUSED_RESULT;
 /// Event name for holdout goal achieved, shouldn’t be used manually
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _Nonnull goalAchievedHoldout;)
 + (NSString * _Nonnull)goalAchievedHoldout SWIFT_WARN_UNUSED_RESULT;
@@ -3766,6 +3821,19 @@ SWIFT_PROTOCOL_NAMED("InAppMessageListener")
 /// (type and the relevant native/custom fields) about to be shown.
 ///
 - (void)willShowInApp:(DTRInAppDisplayInfo * _Nonnull)inappDisplayInfo;
+/// Delegate method that will be invoked before a personalized custom in-app message is shown,
+/// to get the values that personalize the message.
+/// The SDK calls this method off the main thread and waits at most 3 seconds for the completion.
+/// Only the first call of the completion is used. When the values are not provided in time or
+/// a required value is missing, the message is shown with its default texts or not shown,
+/// depending on its configuration in the Dataroid Panel.
+/// \param userId Customer ID of the current user
+///
+/// \param language Language of the content that will be shown
+///
+/// \param completion Block to call with the values of the user
+///
+- (void)getDataroidPersonalizationAttributesWithUserId:(NSString * _Nonnull)userId language:(NSString * _Nonnull)language completion:(void (^ _Nonnull)(DataroidPersonalizationAttributes * _Nullable))completion;
 @end
 
 typedef SWIFT_ENUM_NAMED(NSInteger, DTRInAppMessageLocation, "InAppMessageLocation", open) {

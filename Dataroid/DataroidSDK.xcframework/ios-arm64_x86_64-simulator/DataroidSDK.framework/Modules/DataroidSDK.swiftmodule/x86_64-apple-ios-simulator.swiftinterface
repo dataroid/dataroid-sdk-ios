@@ -302,6 +302,7 @@ extension DataroidSDK.InAppMessageDeliveryType : Swift.CustomStringConvertible {
   @objc public static let inAppMessageClose: Swift.String
   @objc public static let inAppMessageFetched: Swift.String
   @objc public static let inAppExposureHoldout: Swift.String
+  @objc public static let inAppMessageNotShown: Swift.String
   @objc public static let goalAchievedHoldout: Swift.String
   @objc public static let sdkFirstOpen: Swift.String
   @objc public static let deviceUpdateSettings: Swift.String
@@ -879,6 +880,14 @@ extension DataroidSDK.Dataroid : DataroidSDK.DeeplinkClientProtocol {
   @objc override dynamic public init()
   @objc deinit
 }
+@objc @objcMembers final public class DataroidPersonalizationAttributes : ObjectiveC.NSObject {
+  @objc final public let userId: Swift.String
+  @objc final public let attributes: [Swift.String : Swift.String]
+  @nonobjc public init(userId: Swift.String, attributes: [Swift.String : Swift.String])
+  @available(swift, obsoleted: 1.0)
+  @objc(initWithUserId:attributes:) convenience public init(userId: Swift.String, objcAttributes: [Swift.AnyHashable : Any])
+  @objc deinit
+}
 @objc(DTRTextFieldTrackingAttributes) @objcMembers final public class TextFieldTrackingAttributes : DataroidSDK.UIEventTrackingAttributes {
   @objc public init(textField: UIKit.UITextField)
   #if compiler(>=5.3) && $NonescapableTypes
@@ -1158,6 +1167,9 @@ extension DataroidSDK.InAppMessageCappingRuleTimeUnit : Swift.CustomStringConver
   @objc optional func didReceiveInAppMessage(content: DataroidSDK.InAppMessageContent)
   @objc optional func didReceiveCustomInAppMessage(content: DataroidSDK.InAppMessageCustomContent)
   @objc optional func willShowInApp(_ inappDisplayInfo: DataroidSDK.InAppDisplayInfo)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc optional func getDataroidPersonalizationAttributes(userId: Swift.String, language: Swift.String, completion: @escaping (DataroidSDK.DataroidPersonalizationAttributes?) -> Swift.Void)
+  #endif
 }
 @objc(DTRInAppMessageAlertTapListener) public protocol InAppMessageAlertTapListener {
   @objc optional func didTapNativeInapp(button: DataroidSDK.InAppMessageButton, content: DataroidSDK.InAppMessageContent)
@@ -1459,9 +1471,12 @@ final public class InAppMessage : Swift.Codable {
   final public var messageID: Swift.String? {
     get
   }
+  #if compiler(>=5.3) && $NonescapableTypes
+  @available(*, deprecated, message: "Deprecated with no replacement. In-app messages are triggered with trigger rules and this value is always nil.")
   final public var triggers: [DataroidSDK.InAppMessageTrigger]? {
     get
   }
+  #endif
   final public var defaultLanguage: Swift.String? {
     get
   }

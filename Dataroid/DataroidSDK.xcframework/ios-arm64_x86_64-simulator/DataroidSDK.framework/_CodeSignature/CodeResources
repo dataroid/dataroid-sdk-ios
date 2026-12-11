@@ -30,7 +30,7 @@
 		</data>
 		<key>Headers/DataroidSDK-Swift.h</key>
 		<data>
-		c8Nm5r5U4yIS2AnAkSH0Pv0zxZ8=
+		e9xv4wSwe53aK3l0MOIBcfOu+10=
 		</data>
 		<key>Headers/DataroidSDK.h</key>
 		<data>
@@ -38,47 +38,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		xVHOxnj4/OZwyNlTOCpI4oWq5J0=
+		hZfN4NLCvDBwClWB/0MpzpsQP8U=
 		</data>
 		<key>Modules/DataroidSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		iQsHi6gFq+x8HEsBuNHC+lvrHhs=
+		EB9qPfZOCQFkuOhYGyHyXYnBAxY=
 		</data>
 		<key>Modules/DataroidSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		bwc0c1pyWvOW+oDpyvN0b16flkc=
+		5yEiGsgcP34ES4+WOB1wMO6cFsk=
 		</data>
 		<key>Modules/DataroidSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		anbAssawcvJTO3A7t1HVKUxK0h0=
+		Q+tYP6HeJebdsQ6oExcOyXlZ0h8=
 		</data>
 		<key>Modules/DataroidSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		bwc0c1pyWvOW+oDpyvN0b16flkc=
+		5yEiGsgcP34ES4+WOB1wMO6cFsk=
 		</data>
 		<key>Modules/DataroidSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		ZGxTjbtwQEPA4FzQLAzEtU2nUdE=
+		EaXr86NI0FSj/CEEY5awX0985Hc=
 		</data>
 		<key>Modules/DataroidSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		iQsHi6gFq+x8HEsBuNHC+lvrHhs=
+		EB9qPfZOCQFkuOhYGyHyXYnBAxY=
 		</data>
 		<key>Modules/DataroidSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		6Hv+8OzPOd/dQU1ZeVmA4tRWsNk=
+		Y6+6DBpk2SV5myxr9TsT/9ufrB8=
 		</data>
 		<key>Modules/DataroidSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		abNXZmtFOMWON+F64GWRMHz3C54=
+		aG4H8OAqN0USXlNLXL0t01H3ayI=
 		</data>
 		<key>Modules/DataroidSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		6Hv+8OzPOd/dQU1ZeVmA4tRWsNk=
+		Y6+6DBpk2SV5myxr9TsT/9ufrB8=
 		</data>
 		<key>Modules/DataroidSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		t1U9BktCulpiiHE5Awvj7hmqXas=
+		2vn+bV21kveXC66klu8ZHbfICCw=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -149,7 +149,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			b+3RM/y16e/rfT8p5PJldda5lCRA9sYobxPr7aB1T9A=
+			KH0sCiYTljfGuheqfEZ6ab0tr3YWAObcPmSpOEIwsgw=
 			</data>
 		</dict>
 		<key>Headers/DataroidSDK.h</key>
@@ -163,70 +163,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			SqLjk4Ywwp4JCgwsn+gVRXTV5vClFRi2eOUYb8ipg3A=
+			iFz9DeOuf6HPY4M5o6qcJXdAqN79rgurq06K1wnfFkA=
 			</data>
 		</dict>
 		<key>Modules/DataroidSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sVNhPafZpBeiNg0P7hDkko64Lf9HyNr9iJfV2ptjf5s=
+			fT51Lc5kEFndEZTnrVlhHhmV9zqwKdBpO39NB9M/ad4=
 			</data>
 		</dict>
 		<key>Modules/DataroidSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YsPXOzi5zwB4iCAC0znY8h9gUeE+DUaYv1NuEy3E28w=
+			JGmnXj0Qc6GUWExuPWGxZpgn0WZFryKsNeG/ybW4TbQ=
 			</data>
 		</dict>
 		<key>Modules/DataroidSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sVNhPafZpBeiNg0P7hDkko64Lf9HyNr9iJfV2ptjf5s=
+			fT51Lc5kEFndEZTnrVlhHhmV9zqwKdBpO39NB9M/ad4=
 			</data>
 		</dict>
 		<key>Modules/DataroidSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jP5mWmAKfSSo99Enmgh5uFZoaHEdnTFH6lJM7LmneTk=
+			8+V12cl5Rnfem0hELvYlRcU2ilUucQzct1BDiC2RxC8=
 			</data>
 		</dict>
 		<key>Modules/DataroidSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SqLjk4Ywwp4JCgwsn+gVRXTV5vClFRi2eOUYb8ipg3A=
+			iFz9DeOuf6HPY4M5o6qcJXdAqN79rgurq06K1wnfFkA=
 			</data>
 		</dict>
 		<key>Modules/DataroidSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wZ3l1YI4ssiQVOvG+cgr/B6OLHfGfvq5hfSWMftHcJA=
+			cuSp/RSl7eiEcYuuOexEBGcDZ7U58VWGklVjg+hR+Kw=
 			</data>
 		</dict>
 		<key>Modules/DataroidSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			C/vTXMy5bTQgOH6I97sKvL+VQs/dKiinRRB0EPfzmZc=
+			csPDdDfKHcZtLelcBErcmXUwdIBwtr8qeoSzXqUviM8=
 			</data>
 		</dict>
 		<key>Modules/DataroidSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wZ3l1YI4ssiQVOvG+cgr/B6OLHfGfvq5hfSWMftHcJA=
+			cuSp/RSl7eiEcYuuOexEBGcDZ7U58VWGklVjg+hR+Kw=
 			</data>
 		</dict>
 		<key>Modules/DataroidSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mXJUxIH5x8frP91U/2xIiGm7niGsj/CI3m3pBUnD5/g=
+			Wd3lXehCWD7uxnlbsPxy9Vn9+kuLFUoLxJwTxP6YrqU=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
