@@ -72124,23 +72124,37 @@
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/RemoteConfig\/FeatureConfiguratorProtocol.swift",
       "kind": "IntegerLiteral",
-      "offset": 754,
+      "offset": 801,
       "length": 4,
       "value": "1000"
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/RemoteConfig\/FeatureConfiguratorProtocol.swift",
       "kind": "IntegerLiteral",
-      "offset": 820,
+      "offset": 867,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/RemoteConfig\/FeatureConfiguratorProtocol.swift",
       "kind": "IntegerLiteral",
-      "offset": 890,
+      "offset": 937,
       "length": 6,
       "value": "600000"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/RemoteConfig\/FeatureConfiguratorProtocol.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1019,
+      "length": 4,
+      "value": "3000"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/RemoteConfig\/FeatureConfiguratorProtocol.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1096,
+      "length": 4,
+      "value": "1000"
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Factory\/DataroidInstanceRegistry.swift",
@@ -76457,133 +76471,126 @@
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessageHandler.swift",
       "kind": "StringLiteral",
-      "offset": 822,
+      "offset": 991,
       "length": 15,
       "value": "\"connectButton\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessageHandler.swift",
       "kind": "StringLiteral",
-      "offset": 878,
+      "offset": 1047,
       "length": 14,
       "value": "\"connectEvent\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessageHandler.swift",
       "kind": "StringLiteral",
-      "offset": 933,
+      "offset": 1102,
       "length": 14,
       "value": "\"connectClose\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessageHandler.swift",
       "kind": "StringLiteral",
-      "offset": 987,
+      "offset": 1156,
       "length": 16,
       "value": "\"inappMessageId\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessageHandler.swift",
       "kind": "StringLiteral",
-      "offset": 1053,
+      "offset": 1222,
       "length": 7,
       "value": "\"SWIPE\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessageHandler.swift",
       "kind": "StringLiteral",
-      "offset": 2514,
+      "offset": 2720,
       "length": 46,
       "value": "\"com.dataroid.inAppMessageHandler.alertsQueue\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessageHandler.swift",
       "kind": "IntegerLiteral",
-      "offset": 2678,
+      "offset": 2884,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessageHandler.swift",
       "kind": "Array",
-      "offset": 2777,
+      "offset": 2983,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessageHandler.swift",
       "kind": "Array",
-      "offset": 2830,
+      "offset": 3036,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessagePersonalizer.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1307,
-      "length": 1,
-      "value": "3"
-    },
-    {
-      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessagePersonalizer.swift",
       "kind": "StringLiteral",
-      "offset": 1371,
+      "offset": 1322,
       "length": 39,
       "value": "\"com.dataroid.inAppMessagePersonalizer\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessagePersonalizer.swift",
       "kind": "StringLiteral",
-      "offset": 1447,
+      "offset": 1398,
       "length": 9,
       "value": "\"<\/head>\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessagePersonalizer.swift",
       "kind": "StringLiteral",
-      "offset": 1491,
+      "offset": 1442,
       "length": 6,
       "value": "\"<!--\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessagePersonalizer.swift",
       "kind": "StringLiteral",
-      "offset": 1530,
+      "offset": 1481,
       "length": 5,
       "value": "\"-->\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessagePersonalizer.swift",
       "kind": "StringLiteral",
-      "offset": 1567,
+      "offset": 1518,
       "length": 8,
       "value": "\"values\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessagePersonalizer.swift",
       "kind": "StringLiteral",
-      "offset": 1610,
+      "offset": 1561,
       "length": 46,
       "value": "\"<script>window.__DATAROID_PERSONALIZATION = \""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessagePersonalizer.swift",
       "kind": "StringLiteral",
-      "offset": 1691,
+      "offset": 1642,
       "length": 12,
       "value": "\";<\/script>\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessagePersonalizer.swift",
       "kind": "Array",
-      "offset": 1778,
+      "offset": 1729,
       "length": 114,
       "value": "[(\"<\", \"\\u003c\"), (\" \", \"\\u2028\"), (\" \", \"\\u2029\")]"
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessagePersonalizer.swift",
       "kind": "BooleanLiteral",
-      "offset": 10875,
+      "offset": 10808,
       "length": 5,
       "value": "false"
     },
@@ -76938,6 +76945,13 @@
       "value": "0"
     },
     {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessagingManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4198,
+      "length": 1,
+      "value": "0"
+    },
+    {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/SuperAttribute\/SuperAttributeHandler.swift",
       "kind": "StringLiteral",
       "offset": 525,
@@ -77115,42 +77129,49 @@
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/Custom In-App\/CustomInAppMessagePresenter.swift",
       "kind": "FloatLiteral",
-      "offset": 1707,
+      "offset": 2583,
       "length": 3,
       "value": "0.3"
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/Custom In-App\/CustomInAppMessagePresenter.swift",
       "kind": "FloatLiteral",
-      "offset": 1756,
+      "offset": 2632,
       "length": 3,
       "value": "8.0"
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/Custom In-App\/CustomInAppMessagePresenter.swift",
       "kind": "FloatLiteral",
-      "offset": 1806,
+      "offset": 2682,
       "length": 4,
       "value": "0.96"
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/Custom In-App\/CustomInAppMessagePresenter.swift",
       "kind": "FloatLiteral",
-      "offset": 1861,
+      "offset": 2737,
       "length": 4,
       "value": "0.60"
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/Custom In-App\/CustomInAppMessagePresenter.swift",
       "kind": "BooleanLiteral",
-      "offset": 5783,
+      "offset": 3003,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/Custom In-App\/CustomInAppMessagePresenter.swift",
       "kind": "BooleanLiteral",
-      "offset": 5812,
+      "offset": 6602,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/Custom In-App\/CustomInAppMessagePresenter.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6631,
       "length": 5,
       "value": "false"
     },
@@ -77682,7 +77703,7 @@
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessagingEventProcessor.swift",
       "kind": "Array",
-      "offset": 2540,
+      "offset": 2748,
       "length": 2,
       "value": "[]"
     },
@@ -80548,6 +80569,13 @@
       "offset": 824,
       "length": 18,
       "value": "\"snapshot_latency\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/RemoteConfig\/RemoteConfig+FeatureAdditionConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 881,
+      "length": 20,
+      "value": "\"inapp_host_timeout\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessageAttributeMatcher.swift",

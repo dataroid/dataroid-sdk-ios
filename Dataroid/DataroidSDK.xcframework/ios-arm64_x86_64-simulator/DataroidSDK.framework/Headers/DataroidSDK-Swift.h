@@ -1493,7 +1493,9 @@ SWIFT_PROTOCOL_NAMED("InAppMessageListener")
 - (void)willShowInApp:(DTRInAppDisplayInfo * _Nonnull)inappDisplayInfo;
 /// Delegate method that will be invoked before a personalized custom in-app message is shown,
 /// to get the values that personalize the message.
-/// The SDK calls this method off the main thread and waits at most 3 seconds for the completion.
+/// The SDK calls this method off the main thread and waits at most 3 seconds by default for the completion.
+/// This time can be changed through remote config.
+/// Implement it as <code>nonisolated</code> if the conforming type is isolated to the main actor.
 /// Only the first call of the completion is used. When the values are not provided in time or
 /// a required value is missing, the message is shown with its default texts or not shown,
 /// depending on its configuration in the Dataroid Panel.
@@ -3823,7 +3825,9 @@ SWIFT_PROTOCOL_NAMED("InAppMessageListener")
 - (void)willShowInApp:(DTRInAppDisplayInfo * _Nonnull)inappDisplayInfo;
 /// Delegate method that will be invoked before a personalized custom in-app message is shown,
 /// to get the values that personalize the message.
-/// The SDK calls this method off the main thread and waits at most 3 seconds for the completion.
+/// The SDK calls this method off the main thread and waits at most 3 seconds by default for the completion.
+/// This time can be changed through remote config.
+/// Implement it as <code>nonisolated</code> if the conforming type is isolated to the main actor.
 /// Only the first call of the completion is used. When the values are not provided in time or
 /// a required value is missing, the message is shown with its default texts or not shown,
 /// depending on its configuration in the Dataroid Panel.

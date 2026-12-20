@@ -180,7 +180,7 @@
             "value": 5
         },
         "cap_reset_in_days": {
-            "value": 35
+            "value": 95
         },
         "ctx_reset_in_days": {
             "value": 14
@@ -1056,6 +1056,9 @@
         },
         "ios_geof_back_loc_time_int": {
             "value": 600000
+        },
+        "inapp_host_timeout": {
+            "value": 3000
         }
     }
 }
