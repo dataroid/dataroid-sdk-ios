@@ -92,6 +92,24 @@ public enum Platform : Swift.String, Swift.Codable {
 @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers open class FTS5Config : DataroidSDK.FTSConfig {
   @objc deinit
 }
+extension DataroidSDK.Dataroid {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func setDeeplinkResolvedListener(_ listener: (any DataroidSDK.DeeplinkResolvedListener)?)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public static func handleDeeplink(_ url: Foundation.URL?)
+  #endif
+}
+@objc(DTRDeeplinkResolvedListener) public protocol DeeplinkResolvedListener {
+  @objc func deeplinkResolved(_ info: DataroidSDK.DeeplinkResolvedInfo)
+}
+@_hasMissingDesignatedInitializers @objc(DTRDeeplinkResolvedInfo) @objcMembers final public class DeeplinkResolvedInfo : ObjectiveC.NSObject {
+  @objc final public let targetUri: Swift.String
+  @objc final public let isMatched: Swift.Bool
+  @objc final public let linkId: Swift.String?
+  @objc final public let clickId: Swift.String?
+  @objc deinit
+}
 @objc public protocol InternalClientProtocol {
   @objc func postMessage(_ data: Swift.String)
 }
@@ -334,6 +352,7 @@ extension DataroidSDK.InAppMessageDeliveryType : Swift.CustomStringConvertible {
   @objc public static let surveysFetched: Swift.String
   @objc public static let surveyDisplayed: Swift.String
   @objc public static let surveyEnded: Swift.String
+  @objc public static let deferredLinkOpened: Swift.String
   @objc deinit
 }
 @objc public protocol CommerceClientProtocol {

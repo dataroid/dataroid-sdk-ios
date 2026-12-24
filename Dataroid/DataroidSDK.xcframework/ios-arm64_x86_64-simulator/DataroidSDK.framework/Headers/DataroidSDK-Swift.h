@@ -811,6 +811,29 @@ SWIFT_PROTOCOL("_TtP11DataroidSDK23WebBridgeClientProtocol_")
 - (void)trackWebView:(WKWebView * _Nonnull)webView;
 @end
 
+@protocol DTRDeeplinkResolvedListener;
+@interface Dataroid (SWIFT_EXTENSION(DataroidSDK))
+/// Registers the listener that receives the target of campaign links.
+/// Only one listener is kept; registering again replaces the previous one. The SDK keeps
+/// the listener until it is replaced or removed. If a result arrived in this launch before
+/// a listener was registered, it is delivered once on registration.
+/// \param listener The listener, or <code>nil</code> to remove the current one.
+///
+- (void)setDeeplinkResolvedListener:(id <DTRDeeplinkResolvedListener> _Nullable)listener;
+/// Gives the SDK a link that opened the app.
+/// Call it with <code>userActivity.webpageURL</code> from <code>application(_:continue:restorationHandler:)</code>,
+/// or from <code>scene(_:continue:)</code> and <code>scene(_:willConnectTo:options:)</code> in a scene based app.
+/// Only https links are processed; other schemes are ignored.
+/// Pass only the links of your campaign link hosts. The SDK sends the whole link, with its path
+/// and query, to Dataroid, so do not pass other universal links of your app, such as password
+/// reset or sign-in links.
+/// It can be called before the SDK is initialized: the link is kept and processed when the SDK
+/// starts. With more than one SDK instance, the instance that started first processes the link.
+/// \param url The link that opened the app. <code>nil</code> is ignored.
+///
++ (void)handleDeeplink:(NSURL * _Nullable)url;
+@end
+
 @interface Dataroid (SWIFT_EXTENSION(DataroidSDK)) <CustomEventClientProtocol>
 - (void)collectEventWithName:(NSString * _Nonnull)name attributes:(DTRAttributes * _Nonnull)attributes;
 - (void)collectEventWithName:(NSString * _Nonnull)name;
@@ -1133,6 +1156,9 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _No
 /// shouldn’t be used manually
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _Nonnull surveyEnded;)
 + (NSString * _Nonnull)surveyEnded SWIFT_WARN_UNUSED_RESULT;
+/// Event name for an app open that came from a campaign link, shouldn’t be used manually
+SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _Nonnull deferredLinkOpened;)
++ (NSString * _Nonnull)deferredLinkOpened SWIFT_WARN_UNUSED_RESULT;
 @end
 
 /// Interface for view/view controllers, that needs to configure screen tracking
@@ -1192,6 +1218,34 @@ SWIFT_CLASS_NAMED("DeeplinkAttributes")
 - (nonnull instancetype)addDecimal:(NSDecimal)value forKey:(NSString * _Nonnull)name;
 - (nonnull instancetype)addStringArray:(NSArray<NSString *> * _Nonnull)value forKey:(NSString * _Nonnull)name;
 - (nonnull instancetype)addIntArray:(NSArray<NSNumber *> * _Nonnull)value forKey:(NSString * _Nonnull)name;
+@end
+
+/// The result handed to <code>DeeplinkResolvedListener</code>.
+SWIFT_CLASS_NAMED("DeeplinkResolvedInfo")
+@interface DTRDeeplinkResolvedInfo : NSObject
+/// The route the host app should open, exactly as the backend returned it.
+@property (nonatomic, readonly, copy) NSString * _Nonnull targetUri;
+/// Whether a link was matched. Always <code>true</code> when delivered to the listener.
+@property (nonatomic, readonly) BOOL isMatched;
+/// Identifier of the matched link.
+@property (nonatomic, readonly, copy) NSString * _Nullable linkId;
+/// Identifier of the matched click.
+@property (nonatomic, readonly, copy) NSString * _Nullable clickId;
+- (nonnull instancetype)init SWIFT_UNAVAILABLE;
++ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
+@end
+
+/// Receives the target of a campaign link, whether the link opened the app
+/// directly or was matched after the app was installed from the store.
+/// The SDK never opens a screen itself; the host app decides what to do with the target.
+/// The SDK keeps a strong reference to the listener until another one or <code>nil</code> is set, so a
+/// listener that holds the SDK instance should be removed with <code>nil</code> when it is no longer needed.
+SWIFT_PROTOCOL_NAMED("DeeplinkResolvedListener")
+@protocol DTRDeeplinkResolvedListener
+/// Called on the main thread, and only when a link was matched and has a target to deliver.
+/// \param info The matched link and its target.
+///
+- (void)deeplinkResolved:(DTRDeeplinkResolvedInfo * _Nonnull)info;
 @end
 
 @class DTRTouchPoint;
@@ -3143,6 +3197,29 @@ SWIFT_PROTOCOL("_TtP11DataroidSDK23WebBridgeClientProtocol_")
 - (void)trackWebView:(WKWebView * _Nonnull)webView;
 @end
 
+@protocol DTRDeeplinkResolvedListener;
+@interface Dataroid (SWIFT_EXTENSION(DataroidSDK))
+/// Registers the listener that receives the target of campaign links.
+/// Only one listener is kept; registering again replaces the previous one. The SDK keeps
+/// the listener until it is replaced or removed. If a result arrived in this launch before
+/// a listener was registered, it is delivered once on registration.
+/// \param listener The listener, or <code>nil</code> to remove the current one.
+///
+- (void)setDeeplinkResolvedListener:(id <DTRDeeplinkResolvedListener> _Nullable)listener;
+/// Gives the SDK a link that opened the app.
+/// Call it with <code>userActivity.webpageURL</code> from <code>application(_:continue:restorationHandler:)</code>,
+/// or from <code>scene(_:continue:)</code> and <code>scene(_:willConnectTo:options:)</code> in a scene based app.
+/// Only https links are processed; other schemes are ignored.
+/// Pass only the links of your campaign link hosts. The SDK sends the whole link, with its path
+/// and query, to Dataroid, so do not pass other universal links of your app, such as password
+/// reset or sign-in links.
+/// It can be called before the SDK is initialized: the link is kept and processed when the SDK
+/// starts. With more than one SDK instance, the instance that started first processes the link.
+/// \param url The link that opened the app. <code>nil</code> is ignored.
+///
++ (void)handleDeeplink:(NSURL * _Nullable)url;
+@end
+
 @interface Dataroid (SWIFT_EXTENSION(DataroidSDK)) <CustomEventClientProtocol>
 - (void)collectEventWithName:(NSString * _Nonnull)name attributes:(DTRAttributes * _Nonnull)attributes;
 - (void)collectEventWithName:(NSString * _Nonnull)name;
@@ -3465,6 +3542,9 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _No
 /// shouldn’t be used manually
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _Nonnull surveyEnded;)
 + (NSString * _Nonnull)surveyEnded SWIFT_WARN_UNUSED_RESULT;
+/// Event name for an app open that came from a campaign link, shouldn’t be used manually
+SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _Nonnull deferredLinkOpened;)
++ (NSString * _Nonnull)deferredLinkOpened SWIFT_WARN_UNUSED_RESULT;
 @end
 
 /// Interface for view/view controllers, that needs to configure screen tracking
@@ -3524,6 +3604,34 @@ SWIFT_CLASS_NAMED("DeeplinkAttributes")
 - (nonnull instancetype)addDecimal:(NSDecimal)value forKey:(NSString * _Nonnull)name;
 - (nonnull instancetype)addStringArray:(NSArray<NSString *> * _Nonnull)value forKey:(NSString * _Nonnull)name;
 - (nonnull instancetype)addIntArray:(NSArray<NSNumber *> * _Nonnull)value forKey:(NSString * _Nonnull)name;
+@end
+
+/// The result handed to <code>DeeplinkResolvedListener</code>.
+SWIFT_CLASS_NAMED("DeeplinkResolvedInfo")
+@interface DTRDeeplinkResolvedInfo : NSObject
+/// The route the host app should open, exactly as the backend returned it.
+@property (nonatomic, readonly, copy) NSString * _Nonnull targetUri;
+/// Whether a link was matched. Always <code>true</code> when delivered to the listener.
+@property (nonatomic, readonly) BOOL isMatched;
+/// Identifier of the matched link.
+@property (nonatomic, readonly, copy) NSString * _Nullable linkId;
+/// Identifier of the matched click.
+@property (nonatomic, readonly, copy) NSString * _Nullable clickId;
+- (nonnull instancetype)init SWIFT_UNAVAILABLE;
++ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
+@end
+
+/// Receives the target of a campaign link, whether the link opened the app
+/// directly or was matched after the app was installed from the store.
+/// The SDK never opens a screen itself; the host app decides what to do with the target.
+/// The SDK keeps a strong reference to the listener until another one or <code>nil</code> is set, so a
+/// listener that holds the SDK instance should be removed with <code>nil</code> when it is no longer needed.
+SWIFT_PROTOCOL_NAMED("DeeplinkResolvedListener")
+@protocol DTRDeeplinkResolvedListener
+/// Called on the main thread, and only when a link was matched and has a target to deliver.
+/// \param info The matched link and its target.
+///
+- (void)deeplinkResolved:(DTRDeeplinkResolvedInfo * _Nonnull)info;
 @end
 
 @class DTRTouchPoint;

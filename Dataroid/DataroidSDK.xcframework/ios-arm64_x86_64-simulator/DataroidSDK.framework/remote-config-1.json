@@ -77,6 +77,18 @@
                 "event": "crash"
             }
         ],
+        "dl_bckf_base": {
+            "value": 2
+        },
+        "dl_bckf_scale_factor": {
+            "value": 5
+        },
+        "dl_bckf_max_interval": {
+            "value": 21600000
+        },
+        "dl_max_attempt": {
+            "value": 3
+        },
         "e_min_batch": {
             "value": 15
         },
@@ -1059,6 +1071,9 @@
         },
         "inapp_host_timeout": {
             "value": 3000
+        },
+        "deferred_deeplink_enabled": {
+            "value": true
         }
     }
 }

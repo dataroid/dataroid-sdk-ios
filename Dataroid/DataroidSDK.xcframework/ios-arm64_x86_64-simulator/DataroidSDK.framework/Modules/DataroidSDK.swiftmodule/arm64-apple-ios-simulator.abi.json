@@ -2686,6 +2686,16 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DataroidSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "SwiftUI",
         "printedName": "SwiftUI",
         "declKind": "Import",
@@ -2745,6 +2755,553 @@
         "moduleName": "DataroidSDK",
         "declAttributes": [
           "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DataroidSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "DataroidSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DataroidSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DataroidSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DataroidSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DataroidSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DataroidSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DataroidSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DataroidSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "DataroidSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DataroidSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DataroidSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DataroidSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "DeeplinkResolvedListener",
+        "printedName": "DeeplinkResolvedListener",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "deeplinkResolved",
+            "printedName": "deeplinkResolved(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "DeeplinkResolvedInfo",
+                "printedName": "DataroidSDK.DeeplinkResolvedInfo",
+                "usr": "c:@M@DataroidSDK@objc(cs)DTRDeeplinkResolvedInfo"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@DataroidSDK@objc(pl)DTRDeeplinkResolvedListener(im)deeplinkResolved:",
+            "mangledName": "$s11DataroidSDK24DeeplinkResolvedListenerP08deeplinkD0yyAA0cD4InfoCF",
+            "moduleName": "DataroidSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : DataroidSDK.DeeplinkResolvedListener>",
+            "sugared_genericSig": "<Self where Self : DataroidSDK.DeeplinkResolvedListener>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "c:@M@DataroidSDK@objc(pl)DTRDeeplinkResolvedListener",
+        "mangledName": "$s11DataroidSDK24DeeplinkResolvedListenerP",
+        "moduleName": "DataroidSDK",
+        "genericSig": "<τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<Self : AnyObject>",
+        "objc_name": "DTRDeeplinkResolvedListener",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "DeeplinkResolvedInfo",
+        "printedName": "DeeplinkResolvedInfo",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "targetUri",
+            "printedName": "targetUri",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@DataroidSDK@objc(cs)DTRDeeplinkResolvedInfo(py)targetUri",
+            "mangledName": "$s11DataroidSDK20DeeplinkResolvedInfoC9targetUriSSvp",
+            "moduleName": "DataroidSDK",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DataroidSDK@objc(cs)DTRDeeplinkResolvedInfo(im)targetUri",
+                "mangledName": "$s11DataroidSDK20DeeplinkResolvedInfoC9targetUriSSvg",
+                "moduleName": "DataroidSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isMatched",
+            "printedName": "isMatched",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@DataroidSDK@objc(cs)DTRDeeplinkResolvedInfo(py)isMatched",
+            "mangledName": "$s11DataroidSDK20DeeplinkResolvedInfoC9isMatchedSbvp",
+            "moduleName": "DataroidSDK",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DataroidSDK@objc(cs)DTRDeeplinkResolvedInfo(im)isMatched",
+                "mangledName": "$s11DataroidSDK20DeeplinkResolvedInfoC9isMatchedSbvg",
+                "moduleName": "DataroidSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "linkId",
+            "printedName": "linkId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@DataroidSDK@objc(cs)DTRDeeplinkResolvedInfo(py)linkId",
+            "mangledName": "$s11DataroidSDK20DeeplinkResolvedInfoC6linkIdSSSgvp",
+            "moduleName": "DataroidSDK",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DataroidSDK@objc(cs)DTRDeeplinkResolvedInfo(im)linkId",
+                "mangledName": "$s11DataroidSDK20DeeplinkResolvedInfoC6linkIdSSSgvg",
+                "moduleName": "DataroidSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "clickId",
+            "printedName": "clickId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@DataroidSDK@objc(cs)DTRDeeplinkResolvedInfo(py)clickId",
+            "mangledName": "$s11DataroidSDK20DeeplinkResolvedInfoC7clickIdSSSgvp",
+            "moduleName": "DataroidSDK",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DataroidSDK@objc(cs)DTRDeeplinkResolvedInfo(im)clickId",
+                "mangledName": "$s11DataroidSDK20DeeplinkResolvedInfoC7clickIdSSSgvg",
+                "moduleName": "DataroidSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "DeeplinkResolvedInfo",
+                "printedName": "DataroidSDK.DeeplinkResolvedInfo",
+                "usr": "c:@M@DataroidSDK@objc(cs)DTRDeeplinkResolvedInfo"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@DataroidSDK@objc(cs)DTRDeeplinkResolvedInfo(im)init",
+            "mangledName": "$s11DataroidSDK20DeeplinkResolvedInfoCACycfc",
+            "moduleName": "DataroidSDK",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@DataroidSDK@objc(cs)DTRDeeplinkResolvedInfo",
+        "mangledName": "$s11DataroidSDK20DeeplinkResolvedInfoC",
+        "moduleName": "DataroidSDK",
+        "objc_name": "DTRDeeplinkResolvedInfo",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "hasMissingDesignatedInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
         ]
       },
       {
@@ -10234,6 +10791,60 @@
                 "declKind": "Accessor",
                 "usr": "c:@M@DataroidSDK@objc(cs)DataroidPredefinedEvent(cm)surveyEnded",
                 "mangledName": "$s11DataroidSDK0A15PredefinedEventC11surveyEndedSSvgZ",
+                "moduleName": "DataroidSDK",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "deferredLinkOpened",
+            "printedName": "deferredLinkOpened",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@DataroidSDK@objc(cs)DataroidPredefinedEvent(cpy)deferredLinkOpened",
+            "mangledName": "$s11DataroidSDK0A15PredefinedEventC18deferredLinkOpenedSSvpZ",
+            "moduleName": "DataroidSDK",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DataroidSDK@objc(cs)DataroidPredefinedEvent(cm)deferredLinkOpened",
+                "mangledName": "$s11DataroidSDK0A15PredefinedEventC18deferredLinkOpenedSSvgZ",
                 "moduleName": "DataroidSDK",
                 "static": true,
                 "implicit": true,
@@ -46891,6 +47502,13 @@
       },
       {
         "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "DataroidSDK"
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -55678,6 +56296,83 @@
           },
           {
             "kind": "Function",
+            "name": "setDeeplinkResolvedListener",
+            "printedName": "setDeeplinkResolvedListener(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any DataroidSDK.DeeplinkResolvedListener)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DeeplinkResolvedListener",
+                    "printedName": "any DataroidSDK.DeeplinkResolvedListener",
+                    "usr": "c:@M@DataroidSDK@objc(pl)DTRDeeplinkResolvedListener"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@DataroidSDK@objc(cs)Dataroid(im)setDeeplinkResolvedListener:",
+            "mangledName": "$s11DataroidSDK0A0C27setDeeplinkResolvedListeneryyAA0deF0_pSgF",
+            "moduleName": "DataroidSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "handleDeeplink",
+            "printedName": "handleDeeplink(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.URL?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@DataroidSDK@objc(cs)Dataroid(cm)handleDeeplink:",
+            "mangledName": "$s11DataroidSDK0A0C14handleDeeplinkyy10Foundation3URLVSgFZ",
+            "moduleName": "DataroidSDK",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "collectError",
             "printedName": "collectError(_:stacktrace:)",
             "children": [
@@ -56889,6 +57584,16 @@
             "usr": "c:@M@DataroidSDK@objc(pl)UserClientProtocol",
             "mangledName": "$s11DataroidSDK18UserClientProtocolP"
           }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DataroidSDK",
+        "declAttributes": [
+          "RawDocComment"
         ]
       },
       {
@@ -59882,6 +60587,26 @@
         "printedName": "WebKit",
         "declKind": "Import",
         "moduleName": "DataroidSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DataroidSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DataroidSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
       },
       {
         "kind": "Import",
@@ -69348,13 +70073,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Comparable",
-            "printedName": "Comparable",
-            "usr": "s:SL",
-            "mangledName": "$sSL"
-          },
-          {
-            "kind": "Conformance",
             "name": "CustomReflectable",
             "printedName": "CustomReflectable",
             "usr": "s:s17CustomReflectableP",
@@ -69373,6 +70091,13 @@
             "printedName": "Encodable",
             "usr": "s:SE",
             "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Comparable",
+            "printedName": "Comparable",
+            "usr": "s:SL",
+            "mangledName": "$sSL"
           },
           {
             "kind": "Conformance",
@@ -72124,35 +72849,35 @@
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/RemoteConfig\/FeatureConfiguratorProtocol.swift",
       "kind": "IntegerLiteral",
-      "offset": 801,
+      "offset": 847,
       "length": 4,
       "value": "1000"
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/RemoteConfig\/FeatureConfiguratorProtocol.swift",
       "kind": "IntegerLiteral",
-      "offset": 867,
+      "offset": 913,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/RemoteConfig\/FeatureConfiguratorProtocol.swift",
       "kind": "IntegerLiteral",
-      "offset": 937,
+      "offset": 983,
       "length": 6,
       "value": "600000"
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/RemoteConfig\/FeatureConfiguratorProtocol.swift",
       "kind": "IntegerLiteral",
-      "offset": 1019,
+      "offset": 1065,
       "length": 4,
       "value": "3000"
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/RemoteConfig\/FeatureConfiguratorProtocol.swift",
       "kind": "IntegerLiteral",
-      "offset": 1096,
+      "offset": 1142,
       "length": 4,
       "value": "1000"
     },
@@ -72197,6 +72922,13 @@
       "offset": 661,
       "length": 20,
       "value": "\"dataroidIdInfoList\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Database\/Dataroid\/DataroidStore+KeyValue.swift",
+      "kind": "StringLiteral",
+      "offset": 729,
+      "length": 27,
+      "value": "\"deferredDeeplinkFirstOpen\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/Validation\/EventPrefixValidationRule.swift",
@@ -72475,6 +73207,391 @@
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/IdAllocation\/IdAllocationManager.swift",
       "kind": "BooleanLiteral",
       "offset": 2096,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/DeferredDeeplink\/DeferredDeeplinkSignals.swift",
+      "kind": "StringLiteral",
+      "offset": 2340,
+      "length": 28,
+      "value": "\"SIMULATOR_MODEL_IDENTIFIER\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/DeferredDeeplink\/DeferredDeeplinkOutcomeHandler.swift",
+      "kind": "StringLiteral",
+      "offset": 1117,
+      "length": 16,
+      "value": "\"userRedirected\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Services\/DeferredDeeplinkService.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1012,
+      "length": 3,
+      "value": "429"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Services\/DeferredDeeplinkService.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1050,
+      "length": 3,
+      "value": "500"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Services\/DeferredDeeplinkService.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1056,
+      "length": 3,
+      "value": "599"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Services\/DeferredDeeplinkService.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2475,
+      "length": 3,
+      "value": "200"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Services\/DeferredDeeplinkService.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2481,
+      "length": 3,
+      "value": "300"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Services\/DeferredDeeplinkService.swift",
+      "kind": "StringLiteral",
+      "offset": 2517,
+      "length": 9,
+      "value": "\"success\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Responses\/DeferredDeeplinkResponse.swift",
+      "kind": "StringLiteral",
+      "offset": 629,
+      "length": 9,
+      "value": "\"MATCHED\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Responses\/DeferredDeeplinkResponse.swift",
+      "kind": "StringLiteral",
+      "offset": 698,
+      "length": 10,
+      "value": "\"NO_MATCH\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Responses\/DeferredDeeplinkResponse.swift",
+      "kind": "StringLiteral",
+      "offset": 769,
+      "length": 8,
+      "value": "\"OPENED\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Responses\/DeferredDeeplinkResponse.swift",
+      "kind": "StringLiteral",
+      "offset": 872,
+      "length": 11,
+      "value": "\"NOT_FOUND\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Responses\/DeferredDeeplinkResponse.swift",
+      "kind": "StringLiteral",
+      "offset": 968,
+      "length": 10,
+      "value": "\"DISABLED\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Responses\/DeferredDeeplinkResponse.swift",
+      "kind": "StringLiteral",
+      "offset": 1144,
+      "length": 4,
+      "value": "\"st\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Responses\/DeferredDeeplinkResponse.swift",
+      "kind": "StringLiteral",
+      "offset": 1188,
+      "length": 5,
+      "value": "\"lid\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Responses\/DeferredDeeplinkResponse.swift",
+      "kind": "StringLiteral",
+      "offset": 1217,
+      "length": 5,
+      "value": "\"cid\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Responses\/DeferredDeeplinkResponse.swift",
+      "kind": "StringLiteral",
+      "offset": 1251,
+      "length": 5,
+      "value": "\"eid\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Responses\/DeferredDeeplinkResponse.swift",
+      "kind": "StringLiteral",
+      "offset": 1288,
+      "length": 9,
+      "value": "\"cnrules\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Responses\/DeferredDeeplinkResponse.swift",
+      "kind": "StringLiteral",
+      "offset": 1329,
+      "length": 12,
+      "value": "\"event-attr\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkOpenRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 775,
+      "length": 5,
+      "value": "\"oid\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkOpenRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 811,
+      "length": 5,
+      "value": "\"did\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkOpenRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 842,
+      "length": 5,
+      "value": "\"url\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkResolveRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 871,
+      "length": 5,
+      "value": "\"rid\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkResolveRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 907,
+      "length": 5,
+      "value": "\"did\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkResolveRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 948,
+      "length": 4,
+      "value": "\"ds\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkResolveRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 2023,
+      "length": 16,
+      "value": "\"deferred-links\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkResolveRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 2073,
+      "length": 4,
+      "value": "\"v1\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkResolveRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 2123,
+      "length": 9,
+      "value": "\"resolve\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkResolveRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 2175,
+      "length": 6,
+      "value": "\"open\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkResolveRequest.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2322,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkResolveRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 2424,
+      "length": 4,
+      "value": "\"dc\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkResolveRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 2460,
+      "length": 5,
+      "value": "\"osv\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkResolveRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 2493,
+      "length": 5,
+      "value": "\"mdl\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkResolveRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 2532,
+      "length": 6,
+      "value": "\"scrW\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkResolveRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 2573,
+      "length": 6,
+      "value": "\"scrH\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkResolveRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 2613,
+      "length": 6,
+      "value": "\"scrS\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkResolveRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 2650,
+      "length": 5,
+      "value": "\"lng\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkResolveRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 2686,
+      "length": 4,
+      "value": "\"tz\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkResolveRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 3539,
+      "length": 4,
+      "value": "\"it\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkResolveRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 3577,
+      "length": 5,
+      "value": "\"foa\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Networking\/Requests\/DeferredDeeplinkResolveRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 3611,
+      "length": 4,
+      "value": "\"sa\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/DeferredDeeplink\/DeferredDeeplinkLinkEntry.swift",
+      "kind": "StringLiteral",
+      "offset": 838,
+      "length": 7,
+      "value": "\"https\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/DeferredDeeplink\/DeferredDeeplinkLinkEntry.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1476,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/DeferredDeeplink\/DeferredDeeplinkManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1767,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/DeferredDeeplink\/DeferredDeeplinkManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2941,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/DeferredDeeplink\/DeferredDeeplinkManager.swift",
+      "kind": "Array",
+      "offset": 3069,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/DeferredDeeplink\/DeferredDeeplinkManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3417,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/DeferredDeeplink\/DeferredDeeplinkManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3649,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/DeferredDeeplink\/DeferredDeeplinkManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3935,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/DeferredDeeplink\/DeferredDeeplinkManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 9909,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/DeferredDeeplink\/DeferredDeeplinkManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 14534,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/DeferredDeeplink\/DeferredDeeplinkRequestCycle.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2013,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/DeferredDeeplink\/DeferredDeeplinkRequestCycle.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2567,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/DeferredDeeplink\/DeferredDeeplinkFirstOpenMarker.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3391,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/DeferredDeeplink\/DeferredDeeplinkFirstOpenMarker.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3516,
       "length": 5,
       "value": "false"
     },
@@ -73347,6 +74464,13 @@
       "value": "\"surveyEnded\""
     },
     {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/PredefinedEvent.swift",
+      "kind": "StringLiteral",
+      "offset": 7483,
+      "length": 20,
+      "value": "\"deferredLinkOpened\""
+    },
+    {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Snapshot\/SnapshotDispatcher.swift",
       "kind": "StringLiteral",
       "offset": 528,
@@ -74045,6 +75169,13 @@
       "offset": 2123,
       "length": 31,
       "value": "\"dataroid.surveyInProgressInfo\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Commons\/UserDefaultsKeys.swift",
+      "kind": "StringLiteral",
+      "offset": 2194,
+      "length": 38,
+      "value": "\"dataroid.deferredDeeplinkPendingLink\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Helpers\/LocationFetcher.swift",
@@ -76049,6 +77180,13 @@
       "value": "[\"UICalloutBarButton\"]"
     },
     {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Database\/Cache\/DeviceIdCache.swift",
+      "kind": "BooleanLiteral",
+      "offset": 758,
+      "length": 5,
+      "value": "false"
+    },
+    {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/Models\/InAppMessageSessionEndBehavior.swift",
       "kind": "StringLiteral",
       "offset": 662,
@@ -77057,6 +78195,20 @@
       "value": "3024000000"
     },
     {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/RemoteConfig\/RemoteConfigurator+SystemConfigurator.swift",
+      "kind": "IntegerLiteral",
+      "offset": 956,
+      "length": 5,
+      "value": "1000"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/RemoteConfig\/RemoteConfigurator+SystemConfigurator.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7965,
+      "length": 1,
+      "value": "0"
+    },
+    {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/Models\/InAppMessageDisplayFrequency.swift",
       "kind": "IntegerLiteral",
       "offset": 574,
@@ -77734,6 +78886,13 @@
       "offset": 631,
       "length": 8,
       "value": "\"SURVEY\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Models\/Goal\/GoalPayloadItem.swift",
+      "kind": "StringLiteral",
+      "offset": 668,
+      "length": 15,
+      "value": "\"DEFERRED_LINK\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/Models\/InAppMessageStorageModel.swift",
@@ -78914,35 +80073,35 @@
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Factory\/Factory.swift",
       "kind": "StringLiteral",
-      "offset": 1820,
+      "offset": 1878,
       "length": 32,
       "value": "\"com.dataroid.instanceLockQueue\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Factory\/Factory.swift",
       "kind": "Dictionary",
-      "offset": 1915,
+      "offset": 1973,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Factory\/Factory.swift",
       "kind": "StringLiteral",
-      "offset": 5940,
+      "offset": 5998,
       "length": 26,
       "value": "\".idAllocationManagerLock\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Factory\/Factory.swift",
       "kind": "StringLiteral",
-      "offset": 6117,
+      "offset": 6175,
       "length": 28,
       "value": "\".contextTriggerManagerLock\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Factory\/Factory.swift",
       "kind": "StringLiteral",
-      "offset": 6288,
+      "offset": 6346,
       "length": 20,
       "value": "\".surveyManagerLock\""
     },
@@ -80578,6 +81737,13 @@
       "value": "\"inapp_host_timeout\""
     },
     {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/RemoteConfig\/RemoteConfig+FeatureAdditionConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 947,
+      "length": 27,
+      "value": "\"deferred_deeplink_enabled\""
+    },
+    {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/InAppMessaging\/InAppMessageAttributeMatcher.swift",
       "kind": "StringLiteral",
       "offset": 5491,
@@ -81101,6 +82267,34 @@
       "offset": 3473,
       "length": 25,
       "value": "\"crash_reporting_version\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/RemoteConfig\/RemoteConfig+SystemConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 3558,
+      "length": 14,
+      "value": "\"dl_bckf_base\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/RemoteConfig\/RemoteConfig+SystemConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 3639,
+      "length": 22,
+      "value": "\"dl_bckf_scale_factor\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/RemoteConfig\/RemoteConfig+SystemConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 3716,
+      "length": 22,
+      "value": "\"dl_bckf_max_interval\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Core\/RemoteConfig\/RemoteConfig+SystemConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 3790,
+      "length": 16,
+      "value": "\"dl_max_attempt\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/Commerce\/Builder\/AddToCartEventBuilder.swift",
@@ -81967,6 +83161,20 @@
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Operations\/SurveysFetchOperation.swift",
       "kind": "BooleanLiteral",
       "offset": 1018,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Operations\/DeferredDeeplinkOpenOperation.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1149,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Operations\/DeferredDeeplinkResolveOperation.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1296,
       "length": 4,
       "value": "true"
     },
