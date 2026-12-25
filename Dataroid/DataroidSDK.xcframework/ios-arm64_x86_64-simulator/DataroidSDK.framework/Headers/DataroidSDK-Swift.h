@@ -814,9 +814,13 @@ SWIFT_PROTOCOL("_TtP11DataroidSDK23WebBridgeClientProtocol_")
 @protocol DTRDeeplinkResolvedListener;
 @interface Dataroid (SWIFT_EXTENSION(DataroidSDK))
 /// Registers the listener that receives the target of campaign links.
-/// Only one listener is kept; registering again replaces the previous one. The SDK keeps
-/// the listener until it is replaced or removed. If a result arrived in this launch before
-/// a listener was registered, it is delivered once on registration.
+/// Only one listener is kept; registering again replaces the previous one. The SDK keeps a strong
+/// reference to the listener until it is replaced or removed, so register an application-level
+/// listener right after the SDK is initialized. Remove it by passing <code>nil</code> when it is no longer
+/// needed. Do not pass <code>nil</code> from the listener’s <code>deinit</code> (Swift) or <code>dealloc</code> (Objective-C).
+/// Doing so can remove a newly registered listener.
+/// If a result arrived in this launch before a listener was registered, it is delivered once on
+/// registration.
 /// \param listener The listener, or <code>nil</code> to remove the current one.
 ///
 - (void)setDeeplinkResolvedListener:(id <DTRDeeplinkResolvedListener> _Nullable)listener;
@@ -1240,6 +1244,8 @@ SWIFT_CLASS_NAMED("DeeplinkResolvedInfo")
 /// The SDK never opens a screen itself; the host app decides what to do with the target.
 /// The SDK keeps a strong reference to the listener until another one or <code>nil</code> is set, so a
 /// listener that holds the SDK instance should be removed with <code>nil</code> when it is no longer needed.
+/// Do not pass <code>nil</code> from the listener’s <code>deinit</code> (Swift) or <code>dealloc</code> (Objective-C).
+/// Doing so can remove a newly registered listener.
 SWIFT_PROTOCOL_NAMED("DeeplinkResolvedListener")
 @protocol DTRDeeplinkResolvedListener
 /// Called on the main thread, and only when a link was matched and has a target to deliver.
@@ -3200,9 +3206,13 @@ SWIFT_PROTOCOL("_TtP11DataroidSDK23WebBridgeClientProtocol_")
 @protocol DTRDeeplinkResolvedListener;
 @interface Dataroid (SWIFT_EXTENSION(DataroidSDK))
 /// Registers the listener that receives the target of campaign links.
-/// Only one listener is kept; registering again replaces the previous one. The SDK keeps
-/// the listener until it is replaced or removed. If a result arrived in this launch before
-/// a listener was registered, it is delivered once on registration.
+/// Only one listener is kept; registering again replaces the previous one. The SDK keeps a strong
+/// reference to the listener until it is replaced or removed, so register an application-level
+/// listener right after the SDK is initialized. Remove it by passing <code>nil</code> when it is no longer
+/// needed. Do not pass <code>nil</code> from the listener’s <code>deinit</code> (Swift) or <code>dealloc</code> (Objective-C).
+/// Doing so can remove a newly registered listener.
+/// If a result arrived in this launch before a listener was registered, it is delivered once on
+/// registration.
 /// \param listener The listener, or <code>nil</code> to remove the current one.
 ///
 - (void)setDeeplinkResolvedListener:(id <DTRDeeplinkResolvedListener> _Nullable)listener;
@@ -3626,6 +3636,8 @@ SWIFT_CLASS_NAMED("DeeplinkResolvedInfo")
 /// The SDK never opens a screen itself; the host app decides what to do with the target.
 /// The SDK keeps a strong reference to the listener until another one or <code>nil</code> is set, so a
 /// listener that holds the SDK instance should be removed with <code>nil</code> when it is no longer needed.
+/// Do not pass <code>nil</code> from the listener’s <code>deinit</code> (Swift) or <code>dealloc</code> (Objective-C).
+/// Doing so can remove a newly registered listener.
 SWIFT_PROTOCOL_NAMED("DeeplinkResolvedListener")
 @protocol DTRDeeplinkResolvedListener
 /// Called on the main thread, and only when a link was matched and has a target to deliver.

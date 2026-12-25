@@ -73556,14 +73556,14 @@
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/DeferredDeeplink\/DeferredDeeplinkManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 9909,
+      "offset": 10238,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/DeferredDeeplink\/DeferredDeeplinkManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 14534,
+      "offset": 14853,
       "length": 5,
       "value": "false"
     },
