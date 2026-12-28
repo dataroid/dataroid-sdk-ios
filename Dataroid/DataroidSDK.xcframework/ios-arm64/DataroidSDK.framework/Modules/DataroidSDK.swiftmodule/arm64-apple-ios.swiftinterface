@@ -548,6 +548,7 @@ public struct ActionBasedMessage : Swift.Codable {
   @objc final public var appInbox: DataroidSDK.AppInboxConfig
   @objc final public var componentInteraction: DataroidSDK.ComponentInteractionConfig
   @objc final public var crashReporting: DataroidSDK.CrashReportingConfig
+  @objc final public var deferredDeeplink: DataroidSDK.DeferredDeeplinkConfig
   @objc final public var database: DataroidSDK.DatabaseConfig
   @objc final public var inApp: DataroidSDK.InAppMessagingConfig
   @objc final public var logger: DataroidSDK.LoggerConfig
@@ -1999,6 +2000,11 @@ extension DataroidSDK.Dataroid : DataroidSDK.UserClientProtocol {
   #endif
 }
 @objc @_inheritsConvenienceInitializers @objcMembers final public class SurveyConfig : ObjectiveC.NSObject {
+  @objc final public var enabled: Swift.Bool
+  @objc override dynamic public init()
+  @objc deinit
+}
+@objc @_inheritsConvenienceInitializers @objcMembers final public class DeferredDeeplinkConfig : ObjectiveC.NSObject {
   @objc final public var enabled: Swift.Bool
   @objc override dynamic public init()
   @objc deinit

@@ -821,13 +821,15 @@ SWIFT_PROTOCOL("_TtP11DataroidSDK23WebBridgeClientProtocol_")
 /// Doing so can remove a newly registered listener.
 /// If a result arrived in this launch before a listener was registered, it is delivered once on
 /// registration.
+/// The listener is called only when the feature is enabled with <code>deferredDeeplink.enabled</code>.
 /// \param listener The listener, or <code>nil</code> to remove the current one.
 ///
 - (void)setDeeplinkResolvedListener:(id <DTRDeeplinkResolvedListener> _Nullable)listener;
 /// Gives the SDK a link that opened the app.
 /// Call it with <code>userActivity.webpageURL</code> from <code>application(_:continue:restorationHandler:)</code>,
 /// or from <code>scene(_:continue:)</code> and <code>scene(_:willConnectTo:options:)</code> in a scene based app.
-/// Only https links are processed; other schemes are ignored.
+/// Only https links are processed; other schemes are ignored. The link is dropped when the
+/// feature is not enabled with <code>deferredDeeplink.enabled</code>.
 /// Pass only the links of your campaign link hosts. The SDK sends the whole link, with its path
 /// and query, to Dataroid, so do not pass other universal links of your app, such as password
 /// reset or sign-in links.
@@ -939,6 +941,7 @@ SWIFT_PROTOCOL("_TtP11DataroidSDK37DataroidComponentInteractionExclusion_")
 @property (nonatomic, readonly) BOOL dtr_isAutoComponentInteractionExclusion;
 @end
 
+@class DeferredDeeplinkConfig;
 @class InAppMessagingConfig;
 @class LoggerConfig;
 @class NetworkConfig;
@@ -959,6 +962,7 @@ SWIFT_CLASS("_TtC11DataroidSDK14DataroidConfig")
 @property (nonatomic, strong) AppInboxConfig * _Nonnull appInbox;
 @property (nonatomic, strong) ComponentInteractionConfig * _Nonnull componentInteraction;
 @property (nonatomic, strong) CrashReportingConfig * _Nonnull crashReporting;
+@property (nonatomic, strong) DeferredDeeplinkConfig * _Nonnull deferredDeeplink;
 @property (nonatomic, strong) DatabaseConfig * _Nonnull database;
 @property (nonatomic, strong) InAppMessagingConfig * _Nonnull inApp;
 @property (nonatomic, strong) LoggerConfig * _Nonnull logger;
@@ -1252,6 +1256,21 @@ SWIFT_PROTOCOL_NAMED("DeeplinkResolvedListener")
 /// \param info The matched link and its target.
 ///
 - (void)deeplinkResolved:(DTRDeeplinkResolvedInfo * _Nonnull)info;
+@end
+
+/// Host-app facing switch for deferred deeplinks.
+/// Companion to the remote-config flag (<code>feature_configs.deferred_deeplink_enabled</code>): the feature
+/// only runs when <em>both</em> the remote flag and this client-side switch are on.
+SWIFT_CLASS("_TtC11DataroidSDK22DeferredDeeplinkConfig")
+@interface DeferredDeeplinkConfig : NSObject
+/// Turns deferred deeplinks on for this app. Defaults to <code>false</code>, so an app that does not use
+/// the feature sends no resolve or open request.
+/// Set it before the SDK is initialized: a new installation is recognized only when the SDK
+/// starts with the feature on.
+/// Turning it off while the SDK is running stops the feature from its next step on; a request
+/// that is already on its way is not cancelled at that moment.
+@property (nonatomic) BOOL enabled;
+- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 @end
 
 @class DTRTouchPoint;
@@ -3213,13 +3232,15 @@ SWIFT_PROTOCOL("_TtP11DataroidSDK23WebBridgeClientProtocol_")
 /// Doing so can remove a newly registered listener.
 /// If a result arrived in this launch before a listener was registered, it is delivered once on
 /// registration.
+/// The listener is called only when the feature is enabled with <code>deferredDeeplink.enabled</code>.
 /// \param listener The listener, or <code>nil</code> to remove the current one.
 ///
 - (void)setDeeplinkResolvedListener:(id <DTRDeeplinkResolvedListener> _Nullable)listener;
 /// Gives the SDK a link that opened the app.
 /// Call it with <code>userActivity.webpageURL</code> from <code>application(_:continue:restorationHandler:)</code>,
 /// or from <code>scene(_:continue:)</code> and <code>scene(_:willConnectTo:options:)</code> in a scene based app.
-/// Only https links are processed; other schemes are ignored.
+/// Only https links are processed; other schemes are ignored. The link is dropped when the
+/// feature is not enabled with <code>deferredDeeplink.enabled</code>.
 /// Pass only the links of your campaign link hosts. The SDK sends the whole link, with its path
 /// and query, to Dataroid, so do not pass other universal links of your app, such as password
 /// reset or sign-in links.
@@ -3331,6 +3352,7 @@ SWIFT_PROTOCOL("_TtP11DataroidSDK37DataroidComponentInteractionExclusion_")
 @property (nonatomic, readonly) BOOL dtr_isAutoComponentInteractionExclusion;
 @end
 
+@class DeferredDeeplinkConfig;
 @class InAppMessagingConfig;
 @class LoggerConfig;
 @class NetworkConfig;
@@ -3351,6 +3373,7 @@ SWIFT_CLASS("_TtC11DataroidSDK14DataroidConfig")
 @property (nonatomic, strong) AppInboxConfig * _Nonnull appInbox;
 @property (nonatomic, strong) ComponentInteractionConfig * _Nonnull componentInteraction;
 @property (nonatomic, strong) CrashReportingConfig * _Nonnull crashReporting;
+@property (nonatomic, strong) DeferredDeeplinkConfig * _Nonnull deferredDeeplink;
 @property (nonatomic, strong) DatabaseConfig * _Nonnull database;
 @property (nonatomic, strong) InAppMessagingConfig * _Nonnull inApp;
 @property (nonatomic, strong) LoggerConfig * _Nonnull logger;
@@ -3644,6 +3667,21 @@ SWIFT_PROTOCOL_NAMED("DeeplinkResolvedListener")
 /// \param info The matched link and its target.
 ///
 - (void)deeplinkResolved:(DTRDeeplinkResolvedInfo * _Nonnull)info;
+@end
+
+/// Host-app facing switch for deferred deeplinks.
+/// Companion to the remote-config flag (<code>feature_configs.deferred_deeplink_enabled</code>): the feature
+/// only runs when <em>both</em> the remote flag and this client-side switch are on.
+SWIFT_CLASS("_TtC11DataroidSDK22DeferredDeeplinkConfig")
+@interface DeferredDeeplinkConfig : NSObject
+/// Turns deferred deeplinks on for this app. Defaults to <code>false</code>, so an app that does not use
+/// the feature sends no resolve or open request.
+/// Set it before the SDK is initialized: a new installation is recognized only when the SDK
+/// starts with the feature on.
+/// Turning it off while the SDK is running stops the feature from its next step on; a request
+/// that is already on its way is not cancelled at that moment.
+@property (nonatomic) BOOL enabled;
+- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 @end
 
 @class DTRTouchPoint;
