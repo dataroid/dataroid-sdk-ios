@@ -1169,11 +1169,47 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _No
 + (NSString * _Nonnull)deferredLinkOpened SWIFT_WARN_UNUSED_RESULT;
 @end
 
+@class UIViewController;
+/// Describes a view controller that auto screen tracking is about to track.
+SWIFT_CLASS_NAMED("DataroidScreenInfo")
+@interface DTRScreenInfo : NSObject
+/// Label of the screen. Matches the <code>viewLabel</code> attribute in <code>viewStart</code> events.
+@property (nonatomic, readonly, copy) NSString * _Nonnull viewLabel;
+/// Class name of the screen. Matches the <code>viewClass</code> attribute in <code>viewStart</code> events.
+@property (nonatomic, readonly, copy) NSString * _Nonnull viewClass;
+/// <code>true</code> when the view controller is the top view controller of the key window.
+@property (nonatomic, readonly) BOOL isTopMost;
+/// <code>true</code> when the view controller is inside a view controller other than a navigation, tab bar or split view controller.
+@property (nonatomic, readonly) BOOL isInner;
+/// <code>true</code> when the view controller is a navigation, tab bar or split view controller.
+@property (nonatomic, readonly) BOOL isContainer;
+/// <code>true</code> when the class of the view controller is defined in an iOS system framework.
+@property (nonatomic, readonly) BOOL isSystem;
+/// The view controller that appeared.
+@property (nonatomic, readonly, weak) UIViewController * _Nullable viewController;
+- (nonnull instancetype)init SWIFT_UNAVAILABLE;
++ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
+@end
+
 /// Interface for view/view controllers, that needs to configure screen tracking
 SWIFT_PROTOCOL("_TtP11DataroidSDK34DataroidScreenTrackingConfigurator_")
 @protocol DataroidScreenTrackingConfigurator <NSObject>
 /// Auto screen tracking name for the object
 @property (nonatomic, readonly, copy) NSString * _Nonnull dtr_screenTrackingName;
+@end
+
+/// Interface for deciding which view controllers auto screen tracking tracks.
+SWIFT_PROTOCOL_NAMED("DataroidScreenTrackingDelegate")
+@protocol DTRScreenTrackingDelegate
+@optional
+/// Called on the main thread each time a view controller appears.
+/// Not called for view controllers that are already excluded, for manual <code>viewStart</code> calls or for SwiftUI screen tracking.
+/// \param screenInfo The view controller that appeared.
+///
+///
+/// returns:
+/// <code>false</code> to leave the view controller out of screen tracking.
+- (BOOL)shouldTrackWithScreenInfo:(DTRScreenInfo * _Nonnull)screenInfo SWIFT_WARN_UNUSED_RESULT;
 @end
 
 /// Interface for defining screen tracking exclusions
@@ -2046,6 +2082,8 @@ SWIFT_PROTOCOL("_TtP11DataroidSDK28ScreenTrackingClientProtocol_")
 @protocol ScreenTrackingClientProtocol
 /// Returns the screen context of the view that is currently being tracked, or <code>nil</code> when no screen is tracked.
 @property (nonatomic, readonly, strong) DTRViewInfo * _Nullable lastTrackedView;
+/// Decides which view controllers auto screen tracking tracks. Held weakly by the SDK.
+@property (nonatomic, strong) id <DTRScreenTrackingDelegate> _Nullable delegate;
 - (void)viewStartWithView:(id <NSObject> _Nonnull)view viewLabel:(NSString * _Nonnull)viewLabel;
 - (void)viewStartWithView:(id <NSObject> _Nonnull)view viewLabel:(NSString * _Nonnull)viewLabel extras:(DTRViewTrackingExtras * _Nonnull)extras;
 - (void)viewStartWithViewClass:(NSString * _Nonnull)viewClass viewLabel:(NSString * _Nonnull)viewLabel;
@@ -3580,11 +3618,47 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _No
 + (NSString * _Nonnull)deferredLinkOpened SWIFT_WARN_UNUSED_RESULT;
 @end
 
+@class UIViewController;
+/// Describes a view controller that auto screen tracking is about to track.
+SWIFT_CLASS_NAMED("DataroidScreenInfo")
+@interface DTRScreenInfo : NSObject
+/// Label of the screen. Matches the <code>viewLabel</code> attribute in <code>viewStart</code> events.
+@property (nonatomic, readonly, copy) NSString * _Nonnull viewLabel;
+/// Class name of the screen. Matches the <code>viewClass</code> attribute in <code>viewStart</code> events.
+@property (nonatomic, readonly, copy) NSString * _Nonnull viewClass;
+/// <code>true</code> when the view controller is the top view controller of the key window.
+@property (nonatomic, readonly) BOOL isTopMost;
+/// <code>true</code> when the view controller is inside a view controller other than a navigation, tab bar or split view controller.
+@property (nonatomic, readonly) BOOL isInner;
+/// <code>true</code> when the view controller is a navigation, tab bar or split view controller.
+@property (nonatomic, readonly) BOOL isContainer;
+/// <code>true</code> when the class of the view controller is defined in an iOS system framework.
+@property (nonatomic, readonly) BOOL isSystem;
+/// The view controller that appeared.
+@property (nonatomic, readonly, weak) UIViewController * _Nullable viewController;
+- (nonnull instancetype)init SWIFT_UNAVAILABLE;
++ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
+@end
+
 /// Interface for view/view controllers, that needs to configure screen tracking
 SWIFT_PROTOCOL("_TtP11DataroidSDK34DataroidScreenTrackingConfigurator_")
 @protocol DataroidScreenTrackingConfigurator <NSObject>
 /// Auto screen tracking name for the object
 @property (nonatomic, readonly, copy) NSString * _Nonnull dtr_screenTrackingName;
+@end
+
+/// Interface for deciding which view controllers auto screen tracking tracks.
+SWIFT_PROTOCOL_NAMED("DataroidScreenTrackingDelegate")
+@protocol DTRScreenTrackingDelegate
+@optional
+/// Called on the main thread each time a view controller appears.
+/// Not called for view controllers that are already excluded, for manual <code>viewStart</code> calls or for SwiftUI screen tracking.
+/// \param screenInfo The view controller that appeared.
+///
+///
+/// returns:
+/// <code>false</code> to leave the view controller out of screen tracking.
+- (BOOL)shouldTrackWithScreenInfo:(DTRScreenInfo * _Nonnull)screenInfo SWIFT_WARN_UNUSED_RESULT;
 @end
 
 /// Interface for defining screen tracking exclusions
@@ -4457,6 +4531,8 @@ SWIFT_PROTOCOL("_TtP11DataroidSDK28ScreenTrackingClientProtocol_")
 @protocol ScreenTrackingClientProtocol
 /// Returns the screen context of the view that is currently being tracked, or <code>nil</code> when no screen is tracked.
 @property (nonatomic, readonly, strong) DTRViewInfo * _Nullable lastTrackedView;
+/// Decides which view controllers auto screen tracking tracks. Held weakly by the SDK.
+@property (nonatomic, strong) id <DTRScreenTrackingDelegate> _Nullable delegate;
 - (void)viewStartWithView:(id <NSObject> _Nonnull)view viewLabel:(NSString * _Nonnull)viewLabel;
 - (void)viewStartWithView:(id <NSObject> _Nonnull)view viewLabel:(NSString * _Nonnull)viewLabel extras:(DTRViewTrackingExtras * _Nonnull)extras;
 - (void)viewStartWithViewClass:(NSString * _Nonnull)viewClass viewLabel:(NSString * _Nonnull)viewLabel;

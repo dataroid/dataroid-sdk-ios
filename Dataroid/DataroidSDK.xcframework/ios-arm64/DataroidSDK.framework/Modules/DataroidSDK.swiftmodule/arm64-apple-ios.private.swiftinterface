@@ -119,6 +119,21 @@ extension DataroidSDK.Dataroid {
 @objc public protocol DataroidScreenTrackingExclusion : ObjectiveC.NSObjectProtocol {
   @objc var dtr_isAutoScreenTrackingExclusion: Swift.Bool { get }
 }
+@_hasMissingDesignatedInitializers @objc(DTRScreenInfo) @objcMembers final public class DataroidScreenInfo : ObjectiveC.NSObject {
+  @objc final public let viewLabel: Swift.String
+  @objc final public let viewClass: Swift.String
+  @objc final public let isTopMost: Swift.Bool
+  @objc final public let isInner: Swift.Bool
+  @objc final public let isContainer: Swift.Bool
+  @objc final public let isSystem: Swift.Bool
+  @objc weak final public var viewController: UIKit.UIViewController? {
+    get
+  }
+  @objc deinit
+}
+@objc(DTRScreenTrackingDelegate) public protocol DataroidScreenTrackingDelegate {
+  @objc optional func shouldTrack(screenInfo: DataroidSDK.DataroidScreenInfo) -> Swift.Bool
+}
 @objc(DTRInAppMessageLocation) public enum InAppMessageLocation : Swift.Int, Swift.CustomStringConvertible, Swift.Decodable {
   case top
   case bottom
@@ -603,6 +618,9 @@ public struct ActionBasedMessage : Swift.Codable {
 @objc public protocol ScreenTrackingClientProtocol {
   #if compiler(>=5.3) && $NonescapableTypes
   @objc var lastTrackedView: DataroidSDK.ViewInfo? { get }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc var delegate: (any DataroidSDK.DataroidScreenTrackingDelegate)? { get set }
   #endif
   @objc func viewStart(view: any ObjectiveC.NSObjectProtocol, viewLabel: Swift.String)
   @objc func viewStart(view: any ObjectiveC.NSObjectProtocol, viewLabel: Swift.String, extras: DataroidSDK.ViewTrackingExtras)

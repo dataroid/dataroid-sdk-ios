@@ -3704,6 +3704,577 @@
       },
       {
         "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "DataroidSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "DataroidSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "DataroidScreenInfo",
+        "printedName": "DataroidScreenInfo",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "viewLabel",
+            "printedName": "viewLabel",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@DataroidSDK@objc(cs)DTRScreenInfo(py)viewLabel",
+            "mangledName": "$s11DataroidSDK0A10ScreenInfoC9viewLabelSSvp",
+            "moduleName": "DataroidSDK",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DataroidSDK@objc(cs)DTRScreenInfo(im)viewLabel",
+                "mangledName": "$s11DataroidSDK0A10ScreenInfoC9viewLabelSSvg",
+                "moduleName": "DataroidSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "viewClass",
+            "printedName": "viewClass",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@DataroidSDK@objc(cs)DTRScreenInfo(py)viewClass",
+            "mangledName": "$s11DataroidSDK0A10ScreenInfoC9viewClassSSvp",
+            "moduleName": "DataroidSDK",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DataroidSDK@objc(cs)DTRScreenInfo(im)viewClass",
+                "mangledName": "$s11DataroidSDK0A10ScreenInfoC9viewClassSSvg",
+                "moduleName": "DataroidSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isTopMost",
+            "printedName": "isTopMost",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@DataroidSDK@objc(cs)DTRScreenInfo(py)isTopMost",
+            "mangledName": "$s11DataroidSDK0A10ScreenInfoC9isTopMostSbvp",
+            "moduleName": "DataroidSDK",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DataroidSDK@objc(cs)DTRScreenInfo(im)isTopMost",
+                "mangledName": "$s11DataroidSDK0A10ScreenInfoC9isTopMostSbvg",
+                "moduleName": "DataroidSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isInner",
+            "printedName": "isInner",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@DataroidSDK@objc(cs)DTRScreenInfo(py)isInner",
+            "mangledName": "$s11DataroidSDK0A10ScreenInfoC7isInnerSbvp",
+            "moduleName": "DataroidSDK",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DataroidSDK@objc(cs)DTRScreenInfo(im)isInner",
+                "mangledName": "$s11DataroidSDK0A10ScreenInfoC7isInnerSbvg",
+                "moduleName": "DataroidSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isContainer",
+            "printedName": "isContainer",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@DataroidSDK@objc(cs)DTRScreenInfo(py)isContainer",
+            "mangledName": "$s11DataroidSDK0A10ScreenInfoC11isContainerSbvp",
+            "moduleName": "DataroidSDK",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DataroidSDK@objc(cs)DTRScreenInfo(im)isContainer",
+                "mangledName": "$s11DataroidSDK0A10ScreenInfoC11isContainerSbvg",
+                "moduleName": "DataroidSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isSystem",
+            "printedName": "isSystem",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@DataroidSDK@objc(cs)DTRScreenInfo(py)isSystem",
+            "mangledName": "$s11DataroidSDK0A10ScreenInfoC8isSystemSbvp",
+            "moduleName": "DataroidSDK",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DataroidSDK@objc(cs)DTRScreenInfo(im)isSystem",
+                "mangledName": "$s11DataroidSDK0A10ScreenInfoC8isSystemSbvg",
+                "moduleName": "DataroidSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "viewController",
+            "printedName": "viewController",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WeakStorage",
+                "printedName": "UIKit.UIViewController?"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@DataroidSDK@objc(cs)DTRScreenInfo(py)viewController",
+            "mangledName": "$s11DataroidSDK0A10ScreenInfoC14viewControllerSo06UIViewF0CSgvp",
+            "moduleName": "DataroidSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "ReferenceOwnership",
+              "SetterAccess",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "ownership": 1,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIViewController?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIViewController",
+                        "printedName": "UIKit.UIViewController",
+                        "usr": "c:objc(cs)UIViewController"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DataroidSDK@objc(cs)DTRScreenInfo(im)viewController",
+                "mangledName": "$s11DataroidSDK0A10ScreenInfoC14viewControllerSo06UIViewF0CSgvg",
+                "moduleName": "DataroidSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "DataroidScreenInfo",
+                "printedName": "DataroidSDK.DataroidScreenInfo",
+                "usr": "c:@M@DataroidSDK@objc(cs)DTRScreenInfo"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@DataroidSDK@objc(cs)DTRScreenInfo(im)init",
+            "mangledName": "$s11DataroidSDK0A10ScreenInfoCACycfc",
+            "moduleName": "DataroidSDK",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@DataroidSDK@objc(cs)DTRScreenInfo",
+        "mangledName": "$s11DataroidSDK0A10ScreenInfoC",
+        "moduleName": "DataroidSDK",
+        "objc_name": "DTRScreenInfo",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "hasMissingDesignatedInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "DataroidScreenTrackingDelegate",
+        "printedName": "DataroidScreenTrackingDelegate",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "shouldTrack",
+            "printedName": "shouldTrack(screenInfo:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "DataroidScreenInfo",
+                "printedName": "DataroidSDK.DataroidScreenInfo",
+                "usr": "c:@M@DataroidSDK@objc(cs)DTRScreenInfo"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@DataroidSDK@objc(pl)DTRScreenTrackingDelegate(im)shouldTrackWithScreenInfo:",
+            "mangledName": "$s11DataroidSDK0A22ScreenTrackingDelegateP11shouldTrack10screenInfoSbAA0acI0C_tF",
+            "moduleName": "DataroidSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : DataroidSDK.DataroidScreenTrackingDelegate>",
+            "sugared_genericSig": "<Self where Self : DataroidSDK.DataroidScreenTrackingDelegate>",
+            "protocolReq": true,
+            "objc_name": "shouldTrackWithScreenInfo:",
+            "declAttributes": [
+              "Optional",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "c:@M@DataroidSDK@objc(pl)DTRScreenTrackingDelegate",
+        "mangledName": "$s11DataroidSDK0A22ScreenTrackingDelegateP",
+        "moduleName": "DataroidSDK",
+        "genericSig": "<τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<Self : AnyObject>",
+        "objc_name": "DTRScreenTrackingDelegate",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -20007,6 +20578,109 @@
                 ],
                 "reqNewWitnessTableEntry": true,
                 "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "delegate",
+            "printedName": "delegate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any DataroidSDK.DataroidScreenTrackingDelegate)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DataroidScreenTrackingDelegate",
+                    "printedName": "any DataroidSDK.DataroidScreenTrackingDelegate",
+                    "usr": "c:@M@DataroidSDK@objc(pl)DTRScreenTrackingDelegate"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@DataroidSDK@objc(pl)ScreenTrackingClientProtocol(py)delegate",
+            "mangledName": "$s11DataroidSDK28ScreenTrackingClientProtocolP8delegateAA0acD8Delegate_pSgvp",
+            "moduleName": "DataroidSDK",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any DataroidSDK.DataroidScreenTrackingDelegate)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "DataroidScreenTrackingDelegate",
+                        "printedName": "any DataroidSDK.DataroidScreenTrackingDelegate",
+                        "usr": "c:@M@DataroidSDK@objc(pl)DTRScreenTrackingDelegate"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DataroidSDK@objc(pl)ScreenTrackingClientProtocol(im)delegate",
+                "mangledName": "$s11DataroidSDK28ScreenTrackingClientProtocolP8delegateAA0acD8Delegate_pSgvg",
+                "moduleName": "DataroidSDK",
+                "genericSig": "<τ_0_0 where τ_0_0 : DataroidSDK.ScreenTrackingClientProtocol>",
+                "sugared_genericSig": "<Self where Self : DataroidSDK.ScreenTrackingClientProtocol>",
+                "protocolReq": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any DataroidSDK.DataroidScreenTrackingDelegate)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "DataroidScreenTrackingDelegate",
+                        "printedName": "any DataroidSDK.DataroidScreenTrackingDelegate",
+                        "usr": "c:@M@DataroidSDK@objc(pl)DTRScreenTrackingDelegate"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DataroidSDK@objc(pl)ScreenTrackingClientProtocol(im)setDelegate:",
+                "mangledName": "$s11DataroidSDK28ScreenTrackingClientProtocolP8delegateAA0acD8Delegate_pSgvs",
+                "moduleName": "DataroidSDK",
+                "genericSig": "<τ_0_0 where τ_0_0 : DataroidSDK.ScreenTrackingClientProtocol>",
+                "sugared_genericSig": "<Self where Self : DataroidSDK.ScreenTrackingClientProtocol>",
+                "protocolReq": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "set"
               }
             ]
           },
@@ -74111,6 +74785,13 @@
       "value": "\"json\""
     },
     {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/ScreenTracking\/UIViewController+ScreenInfo.swift",
+      "kind": "StringLiteral",
+      "offset": 533,
+      "length": 18,
+      "value": "\"\/System\/Library\/\""
+    },
+    {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Database\/CoreData\/DTRCoreDataStack.swift",
       "kind": "StringLiteral",
       "offset": 556,
@@ -79403,6 +80084,13 @@
       "value": "\"SnapshotWriter\""
     },
     {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Geofence\/LocationManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1935,
+      "length": 5,
+      "value": "false"
+    },
+    {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Notifications\/NotificationActionType.swift",
       "kind": "IntegerLiteral",
       "offset": 771,
@@ -80399,23 +81087,30 @@
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Factory\/Factory.swift",
       "kind": "StringLiteral",
-      "offset": 5998,
+      "offset": 6210,
       "length": 26,
       "value": "\".idAllocationManagerLock\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Factory\/Factory.swift",
       "kind": "StringLiteral",
-      "offset": 6175,
+      "offset": 6387,
       "length": 28,
       "value": "\".contextTriggerManagerLock\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Factory\/Factory.swift",
       "kind": "StringLiteral",
-      "offset": 6346,
+      "offset": 6558,
       "length": 20,
       "value": "\".surveyManagerLock\""
+    },
+    {
+      "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Reusables\/Factory\/Factory.swift",
+      "kind": "StringLiteral",
+      "offset": 6723,
+      "length": 22,
+      "value": "\".geofenceManagerLock\""
     },
     {
       "filePath": "\/Users\/dataroid\/actions-runner\/_work\/sdk-ios\/sdk-ios\/Dataroid\/Modules\/Event\/Attributes\/UIEvent\/UIEventTrackingAttributes.swift",
